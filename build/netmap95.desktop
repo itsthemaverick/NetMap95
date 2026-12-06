@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Netmap 95
+Comment=Retro LAN scanner for learning networking and port scanning
+Exec=/usr/bin/netmap95
+Icon=netmap95
+Terminal=false
+Categories=Network;Education;Utility;
+StartupWMClass=Netmap 95
