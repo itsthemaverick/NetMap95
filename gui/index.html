@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Netmap 95</title>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{
+  --desk:#2b4c9b; --desk2:#3560be; --plat:#d4d8de; --hi:#f6f8fb; --lo:#8a909b;
+  --ink:#101828; --map:#e3ecf4; --dot:#b9c8d8; --ping:#ff6b1a; --ok:#1fbf75;
+  --bad:#e5484d; --glow:#ffd23f; --off:#aab2bd;
+  --pix:'Silkscreen','Courier New',monospace; --mono:'IBM Plex Mono','Cascadia Mono',Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:13px/1.45 var(--mono);color:var(--ink);padding:14px;
+  background:conic-gradient(var(--desk) 25%,var(--desk2) 0 50%,var(--desk) 0 75%,var(--desk2) 0) 0 0/6px 6px}
+button,input{font:inherit;color:inherit}
+.win{height:100%;display:grid;grid-template-rows:auto auto 1fr auto;background:var(--plat);
+  border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);min-height:0}
+.titlebar{display:flex;align-items:center;gap:10px;padding:4px 8px;border-bottom:2px solid var(--ink);
+  background:repeating-linear-gradient(#fff 0 2px,var(--plat) 2px 4px)}
+.titlebar b{font:700 14px var(--pix);background:var(--plat);padding:0 10px}
+.box{width:14px;height:14px;border:2px solid var(--ink);background:var(--plat)}
+.mode{margin-left:auto;font:12px var(--pix);background:var(--plat);padding:0 8px;border:2px solid var(--ink)}
+.mode.live{background:var(--ok)} .mode.demo{background:var(--glow)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;border-bottom:2px solid var(--ink)}
+.bar label{display:flex;align-items:center;gap:6px}
+input{border:2px solid var(--ink);background:#fff;padding:4px 8px;width:150px;box-shadow:inset 2px 2px 0 var(--lo)}
+.btn{font:700 12px var(--pix);background:var(--plat);border:2px solid var(--ink);padding:6px 12px;cursor:pointer;
+  box-shadow:inset -2px -2px 0 var(--lo),inset 2px 2px 0 var(--hi),2px 2px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:inset 2px 2px 0 var(--lo)}
+.btn.go{background:var(--ping)} .btn:disabled{opacity:.5;cursor:wait}
+.btn:focus-visible,input:focus-visible,.chip:focus-visible{outline:3px solid var(--glow);outline-offset:1px}
+.count{margin-left:auto;font:12px var(--pix)}
+main{display:grid;grid-template-columns:1fr 330px;min-height:0}
+.mapwrap{position:relative;border-right:2px solid var(--ink);min-height:0;overflow:hidden;
+  background:radial-gradient(var(--dot) 1.2px,transparent 1.4px) 0 0/18px 18px,var(--map)}
+#map{width:100%;height:100%;display:block}
+.sweep{position:absolute;left:50%;top:50%;width:140%;padding-top:140%;height:0;transform:translate(-50%,-50%);pointer-events:none;opacity:0;
+  background:conic-gradient(from 0deg,rgba(255,107,26,.38),rgba(255,107,26,0) 25%,transparent 25%);border-radius:50%}
+.scanning .sweep{opacity:1;animation:spin 3.2s steps(32) infinite}
+@keyframes spin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.link{stroke:var(--ink);stroke-width:2;stroke-dasharray:7 6}
+.link.off{stroke:var(--off);stroke-dasharray:2 7}
+.link.ping{stroke:var(--ping);stroke-width:3;animation:march .5s linear infinite}
+@keyframes march{to{stroke-dashoffset:-13}}
+.node{cursor:pointer} .node:focus-visible{outline:none}
+.tile{fill:var(--hi);stroke:var(--ink);stroke-width:2}
+.shadow{fill:var(--ink)}
+.node.sel .tile,.node:focus-visible .tile{fill:var(--glow)}
+.p-k{fill:var(--ink)} .p-b{fill:var(--ok)} .p-a{fill:var(--hi)}
+.node.off .p-b{fill:var(--off)} .node.off .p-a{fill:var(--plat)}
+.node.me .tile{stroke-dasharray:5 3}
+.nip{font:700 11px var(--mono);text-anchor:middle;fill:var(--ink)}
+.nname{font:11px var(--mono);text-anchor:middle;fill:#3a4658}
+.pop{animation:pop .35s steps(4) both}
+@keyframes pop{from{transform:scale(0)}}
+.empty{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:6px;padding:20px}
+.empty b{font:700 18px var(--pix)}
+aside{display:grid;grid-template-rows:auto 1fr;min-height:0;background:var(--plat)}
+.sec{padding:10px 12px;border-bottom:2px solid var(--ink)}
+.sec h2{font:700 13px var(--pix);margin:0 0 6px;display:flex;justify-content:space-between}
+dl{display:grid;grid-template-columns:76px 1fr;gap:2px 8px;margin:0}
+dt{color:#566174} dd{margin:0;word-break:break-all}
+.pill{display:inline-block;padding:0 8px;border:2px solid var(--ink);font:12px var(--pix)}
+.pill.on{background:var(--ok)} .pill.offp{background:var(--off)}
+.actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.spark{width:100%;height:44px;background:#fff;border:2px solid var(--ink);margin-top:8px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:2px solid var(--ink);background:#fff;padding:2px 8px;cursor:pointer;font:600 12px var(--mono)}
+.chip.open{background:var(--ok)} .chip.closed{background:#fff;color:#566174}
+.chip.filtered{background:var(--glow)} .chip.scan{background:var(--ping)}
+.lesson{margin-top:8px;padding:8px;border:2px dashed var(--ink);background:var(--hi);min-height:84px}
+.lesson b{font-family:var(--pix)}
+.scroll{overflow:auto;min-height:0}
+.log{height:132px;overflow:auto;background:var(--ink);color:#d9e4f2;padding:6px 10px;border-top:2px solid var(--ink);font-size:12px}
+.log div{white-space:pre-wrap} .log .ok{color:#6ff0b0} .log .bad{color:#ff8a8d} .log .hl{color:var(--glow)} .log .dim{color:#7f8da3}
+@media (max-width:860px){main{grid-template-columns:1fr}.mapwrap{height:60vh;border-right:0;border-bottom:2px solid var(--ink)}}
+@media (prefers-reduced-motion:reduce){.scanning .sweep,.link.ping,.pop{animation:none}.scanning .sweep{opacity:.25}}
+</style>
+</head>
+<body>
+<div class="win">
+  <div class="titlebar"><span class="box"></span><b>Netmap 95</b><span class="mode demo" id="mode">demo data</span></div>
+  <div class="bar">
+    <label>Network <input id="cidr" value="192.168.1.0/24" spellcheck="false" aria-label="Network range"></label>
+    <button class="btn go" id="scan">Scan network</button>
+    <span class="count" id="count">0 devices</span>
+  </div>
+  <main>
+    <div class="mapwrap" id="mapwrap">
+      <div class="sweep"></div>
+      <svg id="map" viewBox="0 0 720 520" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Network map"></svg>
+      <div class="empty" id="empty"><b>No devices yet</b><span>Press Scan network to find everything on your router.</span></div>
+    </div>
+    <aside>
+      <div class="scroll">
+        <div class="sec" id="info"><h2>Device</h2><span>Select a device on the map.</span></div>
+        <div class="sec" id="portsec" hidden>
+          <h2>Ports</h2>
+          <div class="chips" id="chips"></div>
+          <div class="lesson" id="lesson">Run a port scan, then click a port to learn what it does.</div>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <div class="log" id="log" role="log" aria-live="polite"><div class="dim">Ready. Only scan networks you own or have permission to test.</div></div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICONS={
+router:["..a......a..","..#......#..","############","#oooooooooo#","#o.a.a.a.ao#","#oooooooooo#","############"],
+laptop:[".##########.",".#oooooooo#.",".#oaaaaaao#.",".#oooooooo#.",".##########.","############","#oooooooooo#","############"],
+phone:["....####....","...#oooo#...","...#oaao#...","...#oaao#...","...#oaao#...","...#oooo#...","...#o##o#...","....####...."],
+desktop:[".##########.",".#oooooooo#.",".#oaaaaaao#.",".#oaaaaaao#.",".#oooooooo#.",".##########.",".....##.....","...######..."],
+printer:["...######...","...#oooo#...","############","#oooooooo#a#","#oooooooooo#","############","...#oooo#...","...######..."],
+tv:["..#......#..","...#....#...",".##########.",".#oooooooo#.",".#oaaaaaao#.",".#oaaaaaao#.",".#oooooooo#.",".##########."],
+iot:["..#.#.#.#...",".##########.",".#oooooooo#.","##oo####oo##",".#oo#aa#oo#.","##oo####oo##",".#oooooooo#.",".##########.","..#.#.#.#..."]};
+const icon=(t,s=4)=>(ICONS[t]||ICONS.iot).map((r,y)=>[...r].map((c,x)=>c==='.'?'':
+ `<rect x="${x*s}" y="${y*s}" width="${s}" height="${s}" class="p-${c==='#'?'k':c==='o'?'b':'a'}"/>`).join('')).join('');
+
+const PORTS={21:["FTP","File transfer, sends passwords in plain text. Rarely safe today."],
+22:["SSH","Encrypted remote terminal. Open on servers, Raspberry Pis and some laptops."],
+23:["Telnet","Old remote terminal with no encryption. Open here is a red flag, often on cheap IoT gear."],
+53:["DNS","Turns names into IP addresses. Routers usually answer DNS for your network."],
+80:["HTTP","Unencrypted web pages. Many admin panels (routers, printers) live here."],
+139:["NetBIOS","Legacy Windows file sharing. Usually open on Windows PCs."],
+443:["HTTPS","Encrypted web traffic. The padlock in your browser."],
+445:["SMB","Modern Windows file and printer sharing. Keep it off the internet."],
+3389:["RDP","Windows Remote Desktop. A common attack target when exposed."],
+8080:["HTTP-alt","A second web port, used by TVs, proxies and dev servers."],
+9100:["JetDirect","Raw printing. Printers listen here."]};
+
+const DEMO=[
+{ip:"192.168.1.1",host:"home-router",mac:"A4:2B:B0:11:C3:09",vendor:"TP-Link",type:"router",up:1,rtt:3,open:[53,80,443]},
+{ip:"192.168.1.12",host:"yashraj-pc",mac:"3C:7C:3F:5A:10:E2",vendor:"ASUSTek",type:"desktop",up:1,me:1,rtt:1,open:[139,445]},
+{ip:"192.168.1.23",host:"galaxy-s23",mac:"F8:77:B8:9D:40:7B",vendor:"Samsung",type:"phone",up:1,rtt:38,open:[],filtered:1},
+{ip:"192.168.1.31",host:"living-room-tv",mac:"D0:03:DF:22:8E:51",vendor:"Samsung",type:"tv",up:1,rtt:21,open:[80,8080]},
+{ip:"192.168.1.40",host:"hp-laserjet",mac:"9C:B6:54:0A:77:D3",vendor:"HP",type:"printer",up:1,rtt:9,open:[80,443,9100]},
+{ip:"192.168.1.57",host:"esp32-sensor",mac:"24:6F:28:B1:09:AC",vendor:"Espressif",type:"iot",up:1,rtt:44,open:[23,80]},
+{ip:"192.168.1.64",host:"work-laptop",mac:"B8:27:EB:63:F1:44",vendor:"Dell",type:"laptop",up:1,rtt:6,open:[22]},
+{ip:"192.168.1.77",host:"old-laptop",mac:"00:1B:63:84:45:E6",vendor:"Apple",type:"laptop",up:0,rtt:null,open:[]}];
+
+let devices=[],sel=null,live=false,busy=false,activeES=null;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const log=(t,c='')=>{const l=$('#log'),d=document.createElement('div');d.className=c;d.textContent=t;l.append(d);l.scrollTop=l.scrollHeight};
+const withTimeout=(p,o={},ms=60000)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);return fetch(p,Object.assign({signal:c.signal},o)).finally(()=>clearTimeout(t))};
+const api=(p,o)=>withTimeout(p,o,60000).then(async r=>{const j=await r.json();if(!r.ok)throw new Error(j.error||('HTTP '+r.status));return j});
+
+/* ---------- map ---------- */
+function layout(){
+  const n=devices.filter(d=>d.type!=='router').length,cx=360,cy=260;
+  let i=0;return devices.map(d=>{
+    if(d.type==='router')return{...d,x:cx,y:cy};
+    const a=-Math.PI/2+(i++/Math.max(n,1))*Math.PI*2;
+    return{...d,x:cx+Math.cos(a)*270,y:cy+Math.sin(a)*168};});
+}
+function draw(popIp){
+  const L=layout(),r=L.find(d=>d.type==='router');
+  $('#empty').hidden=devices.length>0;
+  $('#count').textContent=`${devices.length} device${devices.length===1?'':'s'}, ${devices.filter(d=>d.up).length} online`;
+  let s='';
+  if(r)L.filter(d=>d!==r).forEach(d=>{s+=`<line class="link ${d.up?'':'off'} ${d.pinging?'ping':''}" x1="${r.x}" y1="${r.y}" x2="${d.x}" y2="${d.y}"/>`});
+  L.forEach(d=>{
+    const h=(ICONS[d.type]||ICONS.iot).length*4;
+    s+=`<g class="node ${d.up?'':'off'} ${d.ip===sel?'sel':''} ${d.me?'me':''}" tabindex="0" role="button" aria-label="${esc(d.host)} ${esc(d.ip)}" data-ip="${esc(d.ip)}" transform="translate(${d.x-32} ${d.y-32})">
+    <g class="${d.ip===popIp?'pop':''}" style="transform-origin:32px 32px">
+    <rect class="shadow" x="4" y="4" width="64" height="64"/><rect class="tile" width="64" height="64"/>
+    <g transform="translate(8 ${(64-h)/2})">${icon(d.type)}</g></g>
+    <text class="nip" x="32" y="86">${esc(d.ip)}</text><text class="nname" x="32" y="100">${d.me?'this pc':esc(d.host)}</text></g>`});
+  $('#map').innerHTML=s;
+}
+$('#map').addEventListener('click',e=>{const n=e.target.closest('.node');if(n)select(n.dataset.ip)});
+$('#map').addEventListener('keydown',e=>{const n=e.target.closest('.node');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();select(n.dataset.ip)}});
+
+/* ---------- inspector ---------- */
+const cur=()=>devices.find(d=>d.ip===sel);
+function select(ip){sel=ip;draw();info();$('#portsec').hidden=false;showPorts()}
+function info(){
+  const d=cur();if(!d)return;
+  $('#info').innerHTML=`<h2>${esc(d.host)}<span class="pill ${d.up?'on':'offp'}">${d.up?'online':'no reply'}</span></h2>
+  <dl><dt>IP</dt><dd>${esc(d.ip)}</dd><dt>MAC</dt><dd>${esc(d.mac)||'unknown'}</dd><dt>Maker</dt><dd>${esc(d.vendor)||'unknown'}</dd>
+  <dt>Latency</dt><dd>${d.rtt==null?'n/a':d.rtt+' ms'}</dd></dl>
+  <svg class="spark" id="spark" viewBox="0 0 200 44" preserveAspectRatio="none"></svg>
+  <div class="actions"><button class="btn go" id="bping">Ping</button><button class="btn" id="bport">Scan ports</button></div>`;
+  spark();$('#bping').onclick=ping;$('#bport').onclick=portScan;
+}
+function spark(){
+  const d=cur(),h=d.hist||[];if(!h.length){$('#spark').innerHTML='';return}
+  const mx=Math.max(...h.filter(x=>x!=null),10);
+  const pts=h.map((v,i)=>`${i*(200/Math.max(h.length-1,1))},${v==null?42:42-(v/mx)*36}`).join(' ');
+  $('#spark').innerHTML=`<polyline points="${pts}" fill="none" stroke="#101828" stroke-width="2" stroke-dasharray="4 3"/>`+
+   h.map((v,i)=>`<rect x="${i*(200/Math.max(h.length-1,1))-3}" y="${v==null?39:39-(v/mx)*36}" width="6" height="6" fill="${v==null?'#e5484d':'#ff6b1a'}"/>`).join('');
+}
+
+/* ---------- ping ---------- */
+async function ping(){
+  const d=cur();if(!d||busy)return;busy=true;$('#bping').disabled=true;d.pinging=true;draw();
+  log(`$ ping -n 4 ${d.ip}`,'hl');d.hist=[];
+  let res;
+  if(live){try{res=(await api('/api/ping',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ip:d.ip,count:4})})).results}catch(e){log(e.message||'Ping request failed.','bad');res=[null,null,null,null]}}
+  else{res=[];for(let i=0;i<4;i++)res.push(d.up&&Math.random()>.06?Math.max(1,Math.round(d.rtt+(Math.random()*6-3))):null)}
+  for(let i=0;i<res.length;i++){await sleep(live?60:380);const v=res[i];d.hist.push(v);
+    log(v==null?`seq ${i+1}: request timed out`:`seq ${i+1}: reply from ${d.ip} time=${v} ms`,v==null?'bad':'ok');spark()}
+  const got=res.filter(x=>x!=null);d.up=got.length>0;d.rtt=got.length?Math.round(got.reduce((a,b)=>a+b)/got.length):null;
+  log(`${got.length}/${res.length} replies, ${Math.round(100-got.length/res.length*100)}% loss`+(got.length?`, avg ${d.rtt} ms`:'. Device is off, asleep, or blocks ping.'),got.length?'ok':'bad');
+  d.pinging=false;busy=false;draw();info();
+}
+
+/* ---------- ports ---------- */
+function showPorts(){
+  const d=cur();const p=d.ports;
+  $('#chips').innerHTML=p?Object.keys(p).map(k=>`<button class="chip ${p[k]}" data-p="${k}">${k} ${p[k]}</button>`).join(''):'<span>Not scanned yet.</span>';
+  $('#chips').querySelectorAll('.chip').forEach(c=>c.onclick=()=>lesson(+c.dataset.p));
+}
+function lesson(p){
+  const d=cur(),st=d.ports[p],[n,t]=PORTS[p]||['?',''];
+  const why={open:'A server answered the connection, so a program is listening.',closed:'The device replied "nothing here" (a TCP reset). It is reachable, but no service uses this port.',filtered:'No answer at all. A firewall is probably dropping the packets silently.'}[st];
+  $('#lesson').innerHTML=`<b>${p} ${n}</b> is ${st}.<br>${t}<br><br>${why}`;
+}
+async function portScan(){
+  const d=cur();if(!d||busy)return;busy=true;$('#bport').disabled=true;d.ports={};d.pinging=true;draw();
+  const list=Object.keys(PORTS).map(Number);
+  log(`$ scan ${d.ip} (${list.length} common ports)`,'hl');
+  log('Each port: send SYN. SYN/ACK back = open. RST = closed. Silence = filtered.','dim');
+  $('#lesson').textContent='Scanning...';
+  let live_res=null;
+  if(live){try{live_res=(await api('/api/ports',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ip:d.ip,ports:list})})).results}catch(e){log(e.message||'Port scan failed.','bad')}}
+  for(const p of list){
+    let st;
+    if(live_res){st=(live_res.find(r=>r.port===p)||{}).state||'filtered'}
+    else st=!d.up||d.filtered?'filtered':d.open.includes(p)?'open':'closed';
+    d.ports[p]=st;if(!live_res)await sleep(140);
+    log(`${String(p).padEnd(5)} ${st.padEnd(9)} ${PORTS[p][0]}`,st==='open'?'ok':st==='filtered'?'hl':'dim');showPorts();
+  }
+  const o=Object.keys(d.ports).filter(k=>d.ports[k]==='open');
+  log(`Done: ${o.length} open (${o.join(', ')||'none'}).`,'ok');
+  $('#lesson').textContent='Click any port to see what it means.';
+  d.pinging=false;busy=false;draw();info();showPorts();
+}
+
+/* ---------- scan ---------- */
+async function scan(){
+  if(busy)return;busy=true;sel=null;devices=[];$('#scan').disabled=true;$('#mapwrap').classList.add('scanning');
+  $('#info').innerHTML='<h2>Device</h2><span>Scanning...</span>';$('#portsec').hidden=true;draw();
+  log(`$ scan ${$('#cidr').value}`,'hl');
+  const add=d=>{d.hist=[];devices.push(d);log(`found ${d.ip}  ${d.host}  ${d.vendor||''}`,d.up?'ok':'dim');draw(d.ip)};
+  let hadErr=false;
+  if(live){
+    await new Promise(res=>{
+      const es=new EventSource('/api/scan?cidr='+encodeURIComponent($('#cidr').value));
+      activeES=es;
+      const done=()=>{es.close();if(activeES===es)activeES=null;res()};
+      es.addEventListener('device',e=>add(JSON.parse(e.data)));
+      es.addEventListener('scan_error',e=>{hadErr=true;try{log(JSON.parse(e.data).error,'bad')}catch(_){log('Scan refused.','bad')}});
+      es.addEventListener('done',done);
+      es.onerror=()=>{if(!hadErr)log('Scan stream interrupted.','bad');done()};
+    });
+  }else{for(const d of DEMO){await sleep(520);add(JSON.parse(JSON.stringify(d)))}}
+  if(!hadErr)log(`Scan complete: ${devices.length} devices.`,'ok');
+  $('#mapwrap').classList.remove('scanning');$('#scan').disabled=false;busy=false;
+  $('#info').innerHTML='<h2>Device</h2><span>Select a device on the map.</span>';
+}
+$('#scan').onclick=scan;
+window.addEventListener('beforeunload',()=>{
+  if(activeES){activeES.close();activeES=null}
+  if(live&&navigator.sendBeacon)navigator.sendBeacon('/api/cancel');
+});
+
+/* live mode if the Python backend is reachable */
+withTimeout('/api/health',{},900).then(r=>r.json()).then(j=>{
+  live=true;$('#mode').textContent='live';$('#mode').className='mode live';
+  if(j.cidr)$('#cidr').value=j.cidr;}).catch(()=>{});
+draw();
+</script>
+</body>
+</html>
