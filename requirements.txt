@@ -1,0 +1,5 @@
+PyQt5>=5.15,<6
+PyQtWebEngine>=5.15,<6
+Flask>=3.0,<4
+# Optional: enables faster Layer-2 ARP scanning when run with admin/root privileges
+# scapy>=2.5

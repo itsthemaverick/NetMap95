@@ -1,0 +1,5001 @@
+prefix,vendor
+000000,Xerox
+000001,Xerox
+000002,Xerox
+000003,Xerox
+000004,Xerox
+000005,Xerox
+000006,Xerox
+000007,Xerox
+000008,Xerox
+000009,Xerox
+00000A,Omron Tateisi Electronics
+00000B,Matrix
+00000C,Cisco Systems
+00000D,Fibronics
+00000E,Fujitsu Limited
+00000F,Next
+000010,Sytek
+000011,Normerel Systemes
+000012,Information Technology Limited
+000013,Camex
+000014,Netronix
+000015,Datapoint
+000016,DU Pont Pixel Systems
+000017,Oracle
+000018,Webster Computer
+000019,Applied Dynamics International
+00001A,Advanced Micro Devices
+00001B,Novell
+00001C,Bell Technologies
+00001D,Cabletron Systems
+00001E,Telsist Industria Electronica
+00001F,Telco Systems
+000020,Dataindustrier Diab AB
+000021,Sureman Comp. & Commun.
+000022,Visual Technology
+000023,ABB Industrial Systems AB
+000024,Connect AS
+000025,Ramtek
+000026,SHA-KEN
+000027,Japan Radio Company
+000028,Prodigy Systems
+000029,IMC Networks
+00002A,TRW - Sedd/INP
+00002B,Crisp Automation
+00002C,Autotote Limited
+00002D,Chromatics
+00002E,Societe Evira
+00002F,Timeplex
+000030,VG Laboratory Systems
+000031,Qpsx Communications
+000032,Marconi plc
+000033,Egan Machinery Company
+000034,Network Resources
+000035,Spectragraphics
+000036,Atari
+000037,Oxford Metrics Limited
+000038,CSS Labs
+000039,Toshiba
+00003A,Chyron
+00003B,i Controls
+00003C,Auspex Systems
+00003D,Unisys
+00003E,Simpact
+00003F,Syntrex
+000040,Applicon
+000041,ICE
+000042,Metier Management Systems
+000043,Micro Technology
+000044,Castelle
+000045,Ford Aerospace & Comm.
+000046,Olivetti North America
+000047,Nicolet Instruments
+000048,Seiko Epson
+000049,Apricot Computers
+00004A,ADC Codenoll Technology
+00004B,ICL Data OY
+00004C,NEC
+00004D,DCI
+00004E,Ampex
+00004F,Logicraft
+000050,Radisys
+000051,HOB Electronic Gmbh & KG
+000052,Intrusion.com
+000053,Compucorp
+000054,Schneider Electric
+000055,Commissariat A L`Energie Atom.
+000056,DR. B. Struck
+000057,Scitex
+000058,Racore Computer Products
+000059,Hellige Gmbh
+00005A,SysKonnect GmbH
+00005B,Eltec Elektronik AG
+00005C,Telematics International
+00005D,CS Telecom
+00005E,"Icann, Iana Department"
+00005F,Sumitomo Electric Industries
+000060,Kontron Europe GmbH
+000061,Gateway Communications
+000062,Bull HN Information Systems
+000063,Barco Control Rooms Gmbh
+000064,Yokogawa Digital Computer
+000065,Network General
+000066,Talaris Systems
+000067,Soft * Rite
+000068,Rosemount Controls
+000069,Concord Communications
+00006A,Computer Consoles
+00006B,Silicon Graphics
+00006C,Schneider Electric
+00006D,Cray Communications
+00006E,Artisoft
+00006F,Madge
+000070,HCL Limited
+000071,Adra Systems
+000072,Miniware Technology
+000073,Siecor
+000074,Ricoh Company
+000075,Nortel Networks
+000076,Abekas Video System
+000077,Interphase
+000078,Labtam Limited
+000079,Networth Incorporated
+00007A,Dana Computer
+00007B,Research Machines
+00007C,Ampere Incorporated
+00007D,Oracle
+00007E,Clustrix
+00007F,Linotype-hell AG
+000080,Cray Communications A/S
+000081,Bay Networks
+000082,Lectra Systemes SA
+000083,Tadpole Technology PLC
+000084,Supernet
+000085,Canon
+000086,Megahertz
+000087,Hitachi
+000088,Brocade Communications Systems
+000089,Cayman Systems
+00008A,Datahouse Information Systems
+00008B,Infotron
+00008C,Alloy Computer Products (Australia)
+00008D,Cryptek
+00008E,Solbourne Computer
+00008F,Raytheon
+000090,Microcom
+000091,Anritsu
+000092,Cogent Data Technologies
+000093,Proteon
+000094,Asante Technologies
+000095,Sony Tektronix
+000096,Marconi Electronics
+000097,Dell EMC
+000098,Crosscomm
+000099,MTX
+00009A,RC Computer A/S
+00009B,Information International
+00009C,Rolm MIL-Spec Computers
+00009D,Locus Computing
+00009E,Marli
+00009F,Ameristar Technologies
+0000A0,Sanyo Electric
+0000A1,Marquette Electric
+0000A2,Bay Networks
+0000A3,Network Application Technology
+0000A4,Acorn Computers Limited
+0000A5,Tattile SRL
+0000A6,Network General
+0000A7,Network Computing Devices
+0000A8,Stratus Technologies
+0000A9,Network Systems
+0000AA,Xerox
+0000AB,Logic Modeling
+0000AC,Conware Computer Consulting
+0000AD,Bruker Instruments
+0000AE,Dassault Electronique
+0000AF,Canberra Industries
+0000B0,RND-RAD Network Devices
+0000B1,Alpha Micro
+0000B2,Televideo Systems
+0000B3,Cimlinc Incorporated
+0000B4,Edimax Technology
+0000B5,Datability Software SYS.
+0000B6,Micro-matic Research
+0000B7,Dove Computer
+0000B8,Seikosha
+0000B9,Mcdonnell Douglas Computer SYS
+0000BA,Siig
+0000BB,TRI-Data
+0000BC,Rockwell Automation
+0000BD,Ryosei
+0000BE,THE NTI Group
+0000BF,Symmetric Computer Systems
+0000C0,Western Digital
+0000C1,Madge
+0000C2,Information Presentation Tech.
+0000C3,Harris
+0000C4,Waters DIV. OF Millipore
+0000C5,Commscope
+0000C6,EON Systems
+0000C7,Arix
+0000C8,Altos Computer Systems
+0000C9,Emulex
+0000CA,Commscope
+0000CB,Compu-shack Electronic Gmbh
+0000CC,Densan
+0000CD,Allied Telesis Labs
+0000CE,Megadata
+0000CF,Hayes Microcomputer Products
+0000D0,Develcon Electronics
+0000D1,Adaptec Incorporated
+0000D2,SBE
+0000D3,Wang Laboratories
+0000D4,Pure Data
+0000D5,Micrognosis International
+0000D6,Punch Line Holding
+0000D7,Dartmouth College
+0000D8,Novell
+0000D9,Nippon Telegraph & Telephone
+0000DA,Atex
+0000DB,British Telecommunications plc
+0000DC,Hayes Microcomputer Products
+0000DD,TCL Incorporated
+0000DE,Cetia
+0000DF,Bell & Howell PUB SYS DIV
+0000E0,Quadram
+0000E1,Grid Systems
+0000E2,Acer Technologies
+0000E3,Integrated Micro Products
+0000E4,IN2 Groupe Intertechnique
+0000E5,Sigmex
+0000E6,Aptor Produits DE Comm Indust
+0000E7,Star Gate Technologies
+0000E8,Accton Technology
+0000E9,Isicad
+0000EA,Upnod AB
+0000EB,Matsushita Comm. IND.
+0000EC,Microprocess
+0000ED,April
+0000EE,Network Designers
+0000EF,KTI
+0000F0,Samsung Electronics
+0000F1,Magna Computer
+0000F2,Spider Communications
+0000F3,Gandalf Data Limited
+0000F4,Allied Telesis
+0000F5,Diamond Sales Limited
+0000F6,Applied Microsystems
+0000F7,Youth Keep Enterprise
+0000F8,Digital Equipment
+0000F9,Quotron Systems
+0000FA,Microsage Computer Systems
+0000FB,Rechner ZUR Kommunikation
+0000FC,Meiko
+0000FD,High Level Hardware
+0000FE,Annapolis Micro Systems
+0000FF,Camtec Electronics
+000100,Equip'Trans
+000101,Private
+000102,3COM
+000103,3COM
+000104,Dvico
+000105,Beckhoff Automation GmbH
+000106,Tews Datentechnik GmbH
+000107,Leiser GmbH
+000108,Avlab Technology
+000109,Nagano Japan Radio
+00010A,CIS Technology
+00010B,Space CyberLink
+00010C,System Talks
+00010D,Teledyne Dalsa
+00010E,Bri-Link Technologies
+00010F,Brocade Communications Systems
+000110,Gotham Networks
+000111,iDigm
+000112,Shark Multimedia
+000113,Olympus
+000114,Kanda Tsushin Kogyo
+000115,Extratech
+000116,Netspect Technologies
+000117,Canal +
+000118,EZ Digital
+000119,RTUnet (Australia)
+00011A,Hoffmann und Burmeister GbR
+00011B,Unizone Technologies
+00011C,Universal Talkware
+00011D,Centillium Communications
+00011E,Precidia Technologies
+00011F,RC Networks
+000120,Oscilloquartz
+000121,WatchGuard Technologies
+000122,Trend Communications
+000123,Schneider Electric Japan Holdings
+000124,Acer Incorporated
+000125,Yaesu Musen
+000126,PAC Labs
+000127,Open Networks
+000128,EnjoyWeb
+000129,DFI
+00012A,Telematica Sistems Inteligente
+00012B,Telenet
+00012C,Aravox Technologies
+00012D,Komodo Technology
+00012E,PC Partner
+00012F,Twinhead International
+000130,Extreme Networks Headquarters
+000131,Bosch Security Systems
+000132,Dranetz - BMI
+000133,Kyowa Electronic Instruments C
+000134,Selectron Systems AG
+000135,KDC
+000136,CyberTAN Technology
+000137,IT Farm
+000138,XAVi Technologies
+000139,Point Multimedia Systems
+00013A,Shelcad Communications
+00013B,BNA Systems
+00013C,TIW Systems
+00013D,RiscStation
+00013E,Ascom Tateco AB
+00013F,Neighbor World
+000140,Sendtek
+000141,Cable Print
+000142,Cisco Systems
+000143,Cisco Systems
+000144,Dell EMC
+000145,Winsystems
+000146,Tesco Controls
+000147,Zhone Technologies
+000148,X-traWeb
+000149,TDT AG
+00014A,Sony
+00014B,Ennovate Networks
+00014C,Berkeley Process Control
+00014D,Shin Kin Enterprises
+00014E,WIN Enterprises
+00014F,Adtran
+000150,Gilat Communications
+000151,Ensemble Communications
+000152,Chromatek
+000153,Archtek Telecom
+000154,G3M
+000155,Promise Technology
+000156,FIREWIREDIRECT.COM
+000157,Syswave
+000158,Electro Industries/Gauge Tech
+000159,S1
+00015A,Digital Video Broadcasting
+00015B,Italtel S.p.A/RF-UP-I
+00015C,Cadant
+00015D,Oracle
+00015E,Best Technology
+00015F,Digital Design GmbH
+000160,Elmex
+000161,Meta Machine Technology
+000162,Cygnet Technologies
+000163,Cisco Systems
+000164,Cisco Systems
+000165,AirSwitch
+000166,TC Group A/S
+000167,Hioki E.E.
+000168,Vitana
+000169,Celestix Networks Pte
+00016A,Alitec
+00016B,LightChip
+00016C,Foxconn
+00016D,CarrierComm
+00016E,Conklin
+00016F,Inkel
+000170,ESE Embedded System Engineer'g
+000171,Allied Data Technologies
+000172,TechnoLand
+000173,Amcc
+000174,CyberOptics
+000175,Radiant Communications
+000176,Orient Silver Enterprises
+000177,Edsl
+000178,Margi Systems
+000179,Wireless Technology
+00017A,Chengdu Maipu Electric Industrial
+00017B,Heidelberger Druckmaschinen AG
+00017C,AG-E GmbH
+00017D,ThermoQuest
+00017E,Adtek System Science
+00017F,Experience Music Project
+000180,AOpen
+000181,Nortel Networks
+000182,Dica Technologies AG
+000183,Anite Telecoms
+000184,Sieb & Meyer AG
+000185,Hitachi Aloka Medical
+000186,Uwe Disch
+000187,I2SE GmbH
+000188,Lxco Technologies ag
+000189,Refraction Technology
+00018A,ROI Computer AG
+00018B,NetLinks
+00018C,Mega Vision
+00018D,AudeSi Technologies
+00018E,Logitec
+00018F,Kenetec
+000190,SMK-M
+000191,Syred Data Systems
+000192,Texas Digital Systems
+000193,Hanbyul Telecom
+000194,Capital Equipment
+000195,Sena Technologies
+000196,Cisco Systems
+000197,Cisco Systems
+000198,Darim Vision
+000199,HeiSei Electronics
+00019A,Leunig GmbH
+00019B,Kyoto Microcomputer
+00019C,Lumentum
+00019D,E-Control Systems
+00019E,ESS Technology
+00019F,ReadyNet
+0001A0,Infinilink
+0001A1,Mag-Tek
+0001A2,Logical
+0001A3,Genesys Logic
+0001A4,Microlink
+0001A5,Nextcomm
+0001A6,Scientific-Atlanta Arcodan A/S
+0001A7,Unex Technology
+0001A8,Welltech Computer
+0001A9,BMW AG
+0001AA,Airspan Communications
+0001AB,Main Street Networks
+0001AC,Sitara Networks
+0001AD,Coach Master International  d.b.a. CMI Worldwide
+0001AE,Trex Enterprises
+0001AF,Artesyn Embedded Technologies
+0001B0,Fulltek Technology
+0001B1,General Bandwidth
+0001B2,Digital Processing Systems
+0001B3,Precision Electronic Manufacturing
+0001B4,Wayport
+0001B5,Turin Networks
+0001B6,Saejin T&M
+0001B7,Centos
+0001B8,Netsensity
+0001B9,SKF (U.K.) Limited
+0001BA,IC-Net
+0001BB,Frequentis
+0001BC,Brains
+0001BD,Peterson Electro-Musical Products
+0001BE,Gigalink
+0001BF,Teleforce
+0001C0,CompuLab
+0001C1,Vitesse Semiconductor
+0001C2,ARK Research
+0001C3,Acromag
+0001C4,NeoWave
+0001C5,Simpler Networks
+0001C6,Quarry Technologies
+0001C7,Cisco Systems
+0001C8,Thomas Conrad
+0001C9,Cisco Systems
+0001CA,Geocast Network Systems
+0001CB,EVR
+0001CC,Brand Maker Enabler
+0001CD,ARtem
+0001CE,Custom Micro Products
+0001CF,Alpha Data Parallel Systems
+0001D0,VitalPoint
+0001D1,CoNet Communications
+0001D2,inXtron
+0001D3,Paxcomm
+0001D4,Leisure Time
+0001D5,Haedong Info & Comm
+0001D6,manroland AG
+0001D7,F5
+0001D8,Teltronics
+0001D9,Sigma
+0001DA,Wincomm
+0001DB,Freecom Technologies GmbH
+0001DC,Activetelco
+0001DD,Avail Networks
+0001DE,Trango Systems
+0001DF,Isdn Communications
+0001E0,Fast Systems
+0001E1,Kinpo Electronics
+0001E2,Ando Electric
+0001E3,Siemens AG
+0001E4,Sitera
+0001E5,Supernet
+0001E6,Hewlett Packard
+0001E7,Hewlett Packard
+0001E8,Force10 Networks
+0001E9,Litton Marine Systems
+0001EA,Cirilium
+0001EB,C-COM
+0001EC,Ericsson Group
+0001ED,Seta
+0001EE,Comtrol Europe
+0001EF,Camtel Technology
+0001F0,Tridium
+0001F1,Innovative Concepts
+0001F2,Mark of the Unicorn
+0001F3,QPS
+0001F4,Enterasys
+0001F5,Erim
+0001F6,Association of Musical Electronics Industry
+0001F7,Image Display Systems
+0001F8,Texio Technology
+0001F9,TeraGlobal Communications
+0001FA,Horoscas
+0001FB,DoTop Technology
+0001FC,Keyence
+0001FD,Digital Voice Systems
+0001FE,Digital Equipment
+0001FF,Data Direct Networks
+000200,Net & Sys
+000201,IFM Electronic gmbh
+000202,Amino Communications
+000203,Woonsang Telecom
+000204,Bodmann Industries Elektronik GmbH
+000205,Hitachi Denshi
+000206,Telital R&D Denmark A/S
+000207,VisionGlobal Network
+000208,Unify Networks
+000209,Shenzhen SED Information Technology
+00020A,Gefran Spa
+00020B,Native Networks
+00020C,Metro-Optix
+00020D,Micronpc.com
+00020E,ECI Telecom
+00020F,Aatr
+000210,Fenecom
+000211,Nature Worldwide Technology
+000212,SierraCom
+000213,S.D.E.L.
+000214,Dtvro
+000215,Cotas Computer Technology A/B
+000216,Cisco Systems
+000217,Cisco Systems
+000218,Advanced Scientific
+000219,Paralon Technologies
+00021A,Zuma Networks
+00021B,Kollmorgen-Servotronix
+00021C,Network Elements
+00021D,Data General Communication
+000220,Canon Finetech
+00023D,Cisco Systems
+00023F,Compal Electronics
+00024A,Cisco Systems
+00024B,Cisco Systems
+000268,Harris Government Communications
+00026C,Philips CFT
+000278,Samsung Electro Mechanics
+00027D,Cisco Systems
+00027E,Cisco Systems
+0002A5,Hewlett Packard
+0002B3,Intel
+0002B9,Cisco Systems
+0002BA,Cisco Systems
+0002BE,Totsu Engineering
+0002D1,Vivotek
+0002E2,NDC Infared Engineering
+0002EC,Maschoff Design Engineering
+0002EE,Nokia Danmark A/S
+0002F8,Seakr Engineering
+0002FC,Cisco Systems
+0002FD,Cisco Systems
+000331,Cisco Systems
+000332,Cisco Systems
+000334,Omega Engineering
+000347,Intel
+00035F,Prüftechnik Condition Monitoring GmbH & KG
+00036B,Cisco Systems
+00036C,Cisco Systems
+000378,Humax
+000393,Apple
+00039F,Cisco Systems
+0003A0,Cisco Systems
+0003AE,Allied Advanced Manufacturing Pte
+0003E3,Cisco Systems
+0003E4,Cisco Systems
+0003FD,Cisco Systems
+0003FE,Cisco Systems
+0003FF,Microsoft
+00040F,Asus Network Technologies
+00041F,Sony Interactive Entertainment
+000423,Intel
+000427,Cisco Systems
+000428,Cisco Systems
+00043A,Intelligent Telecommunications
+00043C,Sonos
+00044B,Nvidia
+00044D,Cisco Systems
+00044E,Cisco Systems
+00045A,The Linksys Group
+00046D,Cisco Systems
+00046E,Cisco Systems
+00047D,Motorola Solutions
+00049A,Cisco Systems
+00049B,Cisco Systems
+0004A3,Microchip Technology
+0004C0,Cisco Systems
+0004C1,Cisco Systems
+0004C6,Yamaha Motor
+0004D5,Hitachi Information & Communication Engineering
+0004DD,Cisco Systems
+0004DE,Cisco Systems
+0004EA,Hewlett Packard
+0004FD,Japan Control Engineering
+000500,Cisco Systems
+000501,Cisco Systems
+000502,Apple
+000531,Cisco Systems
+000532,Cisco Systems
+000534,Northstar Engineering
+00054E,Philips
+00055D,D-Link Systems
+00055E,Cisco Systems
+00055F,Cisco Systems
+000569,VMware
+000573,Cisco Systems
+000574,Cisco Systems
+000585,Juniper Networks
+00059A,Cisco Systems
+00059B,Cisco Systems
+0005B3,Asahi-Engineering
+0005B5,Broadcom Technologies
+0005C9,LG Innotek
+0005DC,Cisco Systems
+0005DD,Cisco Systems
+0005FC,Schenck Pegasus
+000600,Toshiba Teli
+000618,DigiPower Manufacturing
+00061B,Notebook Development Lab.  Lenovo Japan
+000625,The Linksys Group
+000628,Cisco Systems
+00062A,Cisco Systems
+000632,Mesco Engineering GmbH
+00064A,"Honeywell, (Korea)"
+000652,Cisco Systems
+000653,Cisco Systems
+00065B,Dell
+00067C,Cisco Systems
+0006A6,Artistic Licence Engineering
+0006B1,Sonicwall
+0006C1,Cisco Systems
+0006D6,Cisco Systems
+0006D7,Cisco Systems
+0006EC,Harris
+0006F6,Cisco Systems
+00070D,Cisco Systems
+00070E,Cisco Systems
+000714,Brightcom
+00071E,Tri-M Engineering / Nupak Dev.
+000733,Dancontrol Engineering
+00074F,Cisco Systems
+000750,Cisco Systems
+000759,Boris Manufacturing
+00077D,Cisco Systems
+000784,Cisco Systems
+000785,Cisco Systems
+0007A6,Leviton Manufacturing
+0007AB,Samsung Electronics
+0007AC,Eolring
+0007B3,Cisco Systems
+0007B4,Cisco Systems
+0007E9,Intel
+0007EB,Cisco Systems
+0007EC,Cisco Systems
+000802,Hewlett Packard
+00080D,Toshiba
+00081A,Sanrad Intelligence Storage Communications (2000)
+000820,Cisco Systems
+000821,Cisco Systems
+000828,Koei Engineering
+00082F,Cisco Systems
+000830,Cisco Systems
+000831,Cisco Systems
+000832,Cisco Systems
+000874,Dell
+00087C,Cisco Systems
+00087D,Cisco Systems
+000883,Hewlett Packard
+00088C,Quanta Network Systems
+0008A2,ADI Engineering
+0008A3,Cisco Systems
+0008A4,Cisco Systems
+0008BE,Xenpak MSA Group
+0008C2,Cisco Systems
+0008C6,Philips Consumer Communications
+0008C7,Hewlett Packard
+0008D0,Musashi Engineering
+0008DC,Wiznet
+0008E2,Cisco Systems
+0008E3,Cisco Systems
+0008EA,Motion Control Engineering
+0008FB,SonoSite
+00090F,Fortinet
+000911,Cisco Systems
+000912,Cisco Systems
+000918,Samsung Techwin
+00092D,HTC
+000943,Cisco Systems
+000944,Cisco Systems
+000947,Aztek
+000958,Intelnet
+00095B,Netgear
+00095C,Philips Medical Systems - Cardiac and Monitoring Systems (CM
+00097B,Cisco Systems
+00097C,Cisco Systems
+000991,Intelligent Platforms
+000994,Cronyx Engineering
+0009B0,Onkyo Technology K.K.
+0009B6,Cisco Systems
+0009B7,Cisco Systems
+0009BF,Nintendo
+0009E8,Cisco Systems
+0009E9,Cisco Systems
+0009FB,Philips Patient Monitoring
+000A00,MediaTek
+000A0E,Invivo Research
+000A13,Honeywell Video Systems
+000A17,Nestar Communications
+000A27,Apple
+000A28,Motorola
+000A41,Cisco Systems
+000A42,Cisco Systems
+000A57,Hewlett Packard
+000A8A,Cisco Systems
+000A8B,Cisco Systems
+000A95,Apple
+000AB7,Cisco Systems
+000AB8,Cisco Systems
+000AD9,Sony
+000AE0,Fujitsu Softek
+000AE4,Wistron
+000AEB,TP-Link Technologies
+000AF3,Cisco Systems
+000AF4,Cisco Systems
+000AF7,Broadcom
+000B45,Cisco Systems
+000B46,Cisco Systems
+000B5D,Fujitsu Limited
+000B5E,Audio Engineering Society
+000B5F,Cisco Systems
+000B60,Cisco Systems
+000B7F,Align Engineering
+000B85,Cisco Systems
+000B86,Hewlett Packard Enterprise
+000B94,Digital Monitoring Products
+000BBE,Cisco Systems
+000BBF,Cisco Systems
+000BCD,Hewlett Packard
+000BDB,Dell
+000BE1,Nokia NET Product Operations
+000BFC,Cisco Systems
+000BFD,Cisco Systems
+000BFF,Berkeley Camera Engineering
+000C29,VMware
+000C30,Cisco Systems
+000C31,Cisco Systems
+000C34,Vixen
+000C41,Cisco-Linksys
+000C43,MediaTek
+000C57,Mackie Engineering Services Belgium Bvba
+000C6E,ASUSTek Computer
+000C85,Cisco Systems
+000C86,Cisco Systems
+000C87,AMD
+000C8A,Bose
+000C8E,Mentor Engineering
+000CB1,Salland Engineering (Europe) BV
+000CC7,Intelligent Computer Solutions
+000CCE,Cisco Systems
+000CCF,Cisco Systems
+000CDF,JAI Manufacturing
+000CE6,Fortinet
+000CE7,MediaTek
+000CF1,Intel
+000D05,cybernet manufacturing
+000D1B,Kyoto Electronics Manufacturing
+000D28,Cisco Systems
+000D29,Cisco Systems
+000D3A,Microsoft
+000D44,Audio BU - Logitech
+000D4B,Roku
+000D56,Dell
+000D57,Fujitsu I-Network Systems Limited.
+000D65,Cisco Systems
+000D66,Cisco Systems
+000D78,Engineering & Security
+000D88,D-Link
+000D93,Apple
+000D9D,Hewlett Packard
+000DAE,Samsung Heavy Industries
+000DB6,Broadcom
+000DBC,Cisco Systems
+000DBD,Cisco Systems
+000DC7,Cosmic Engineering
+000DE5,Samsung Thales
+000DE6,Youngbo Engineering
+000DEC,Cisco Systems
+000DED,Cisco Systems
+000E07,Sony
+000E08,Cisco-Linksys
+000E0C,Intel
+000E1F,TCL Networks Equipment
+000E35,Intel
+000E38,Cisco Systems
+000E39,Cisco Systems
+000E58,Sonos
+000E59,Sagemcom Broadband SAS
+000E6D,Murata Manufacturing
+000E7B,Toshiba
+000E7F,Hewlett Packard
+000E83,Cisco Systems
+000E84,Cisco Systems
+000EA6,ASUSTek Computer
+000EB3,Hewlett Packard
+000EBE,B&B Electronics Manufacturing
+000EC7,Motorola Korea
+000ED6,Cisco Systems
+000ED7,Cisco Systems
+000EE2,Custom Engineering
+000EED,Nokia Danmark A/S
+000F0C,Synchronic Engineering
+000F12,Panasonic Europe
+000F1F,Dell
+000F20,Hewlett Packard
+000F23,Cisco Systems
+000F24,Cisco Systems
+000F34,Cisco Systems
+000F35,Cisco Systems
+000F3A,Hisharp
+000F3D,D-Link
+000F4F,PCS Systemtechnik GmbH
+000F61,Hewlett Packard
+000F66,Cisco-Linksys
+000F6D,Midas Engineering
+000F8F,Cisco Systems
+000F90,Cisco Systems
+000FA0,Canon Korea
+000FB0,Compal Electronics
+000FB5,Netgear
+000FBB,Nokia Siemens Networks GmbH & KG.
+000FDE,Sony
+000FF7,Cisco Systems
+000FF8,Cisco Systems
+001007,Cisco Systems
+00100B,Cisco Systems
+00100D,Cisco Systems
+001011,Cisco Systems
+001014,Cisco Systems
+001018,Broadcom
+00101F,Cisco Systems
+001029,Cisco Systems
+00102D,Hitachi Software Engineering
+00102F,Cisco Systems
+001054,Cisco Systems
+001055,Fujitsu Microelectronics
+001079,Cisco Systems
+00107B,Cisco Systems
+001083,Hewlett Packard
+00108C,Fujitsu Services
+0010A6,Cisco Systems
+0010B3,Nokia Multimedia Terminals
+0010DB,Juniper Networks
+0010E3,Hewlett Packard
+0010E6,Applied Intelligent Systems
+0010F6,Cisco Systems
+0010FA,Apple
+0010FF,Cisco Systems
+00110A,Hewlett Packard
+001111,Intel
+001112,Honeywell Cmss
+001120,Cisco Systems
+001121,Cisco Systems
+001124,Apple
+00112F,ASUSTek Computer
+001132,Synology Incorporated
+001143,Dell
+001150,Belkin
+00115C,Cisco Systems
+00115D,Cisco Systems
+001175,Intel
+001176,Intellambda Systems
+001185,Hewlett Packard
+001192,Cisco Systems
+001193,Cisco Systems
+001195,D-Link
+001197,Monitoring Technologies Limited
+00119F,Nokia Danmark A/S
+0011A0,Vtech Engineering Canada
+0011A2,Manufacturing Technology
+0011BB,Cisco Systems
+0011BC,Cisco Systems
+0011D5,Hangzhou Sunyard System Engineering
+0011D8,ASUSTek Computer
+0011FB,Heidelberg Engineering GmbH
+001200,Cisco Systems
+001201,Cisco Systems
+001217,Cisco-Linksys
+00121E,Juniper Networks
+001232,LeWiz Communications
+001237,Texas Instruments
+00123F,Dell
+001243,Cisco Systems
+001244,Cisco Systems
+001247,Samsung Electronics
+001248,Dell EMC
+00124B,Texas Instruments
+001256,LG Information & Comm.
+00125A,Microsoft
+001262,Nokia Danmark A/S
+001267,Panasonic
+001279,Hewlett Packard
+00127F,Cisco Systems
+001280,Cisco Systems
+00129B,E2S Electronic Engineering Solutions
+0012BD,Avantec Manufacturing Limited
+0012D1,Texas Instruments
+0012D2,Texas Instruments
+0012D9,Cisco Systems
+0012DA,Cisco Systems
+0012EE,Sony
+0012F0,Intel Corporate
+0012FB,Samsung Electronics
+0012FE,Lenovo Mobile Communication Technology
+001302,Intel Corporate
+00130E,Focusrite Audio Engineering Limited
+001310,Cisco-Linksys
+001315,Sony Interactive Entertainment
+001319,Cisco Systems
+00131A,Cisco Systems
+001320,Intel Corporate
+001321,Hewlett Packard
+001346,D-Link
+001349,Zyxel Communications
+001350,Silver Spring Networks
+001352,Naztec
+00135F,Cisco Systems
+001360,Cisco Systems
+001370,Nokia Danmark A/S
+001372,Dell
+001377,Samsung Electronics
+00137F,Cisco Systems
+001380,Cisco Systems
+001383,Application Technologies and Engineering Research Laboratory
+0013A1,Crow Electronic Engeneering
+0013A9,Sony
+0013B1,Intelligent Control Systems (Asia) Pte
+0013C3,Cisco Systems
+0013C4,Cisco Systems
+0013CE,Intel Corporate
+0013D4,ASUSTek Computer
+0013E0,Murata Manufacturing
+0013E8,Intel Corporate
+0013FD,Nokia Danmark A/S
+00141B,Cisco Systems
+00141C,Cisco Systems
+001422,Dell
+001438,Hewlett Packard Enterprise
+00144D,Intelligent Systems
+001451,Apple
+001469,Cisco Systems
+00146A,Cisco Systems
+00146C,Netgear
+001478,TP-Link Technologies
+001480,Hitachi-LG Data Storage Korea
+001492,"Liteon, Mobile Media Solution SBU"
+0014A4,Hon Hai Precision Ind.
+0014A7,Nokia Danmark A/S
+0014A8,Cisco Systems
+0014A9,Cisco Systems
+0014AE,Wizlogics
+0014BF,Cisco-Linksys
+0014C2,Hewlett Packard
+0014DC,Communication System Design & Manufacturing (Csdm)
+0014F1,Cisco Systems
+0014F2,Cisco Systems
+0014F6,Juniper Networks
+001500,Intel Corporate
+001517,Intel Corporate
+00151A,Hunter Engineering Company
+00151F,Multivision Intelligent Surveillance (Hong Kong)
+00152A,Nokia
+00152B,Cisco Systems
+00152C,Cisco Systems
+001530,Dell EMC
+00153B,EMH Metering GmbH & KG
+001556,Sagemcom Broadband SAS
+001558,Foxconn
+00155D,Microsoft
+001560,Hewlett Packard
+001562,Cisco Systems
+001563,Cisco Systems
+001564,Behringer Spezielle Studiotechnik GmbH
+00156D,Ubiquiti
+001599,Samsung Electronics
+0015A0,Nokia Danmark A/S
+0015AF,AzureWave Technology
+0015B7,Toshiba
+0015B9,Samsung Electronics
+0015C1,Sony Interactive Entertainment
+0015C5,Dell
+0015C6,Cisco Systems
+0015C7,Cisco Systems
+0015DB,Canesta
+0015DE,Nokia Danmark A/S
+0015E9,D-Link
+0015EB,zte
+0015F2,ASUSTek Computer
+0015F6,Science AND Engineering Services
+0015F9,Cisco Systems
+0015FA,Cisco Systems
+001617,MSI
+001620,Sony
+001632,Samsung Electronics
+001635,Hewlett Packard
+001636,Quanta Computer
+00163E,Xensource
+001646,Cisco Systems
+001647,Cisco Systems
+00164E,Nokia Danmark A/S
+001656,Nintendo
+00166B,Samsung Electronics
+00166C,Samsung Electronics
+00166F,Intel Corporate
+001676,Intel Corporate
+00169C,Cisco Systems
+00169D,Cisco Systems
+0016B6,Cisco-Linksys
+0016B8,Sony
+0016BC,Nokia Danmark A/S
+0016C7,Cisco Systems
+0016C8,Cisco Systems
+0016CB,Apple
+0016CE,Hon Hai Precision Ind.
+0016CF,Hon Hai Precision Ind.
+0016D3,Wistron
+0016D4,Compal Communications
+0016DB,Samsung Electronics
+0016E4,Vanguard Security Engineering
+0016EA,Intel Corporate
+0016EB,Intel Corporate
+0016F0,Dell
+001708,Hewlett Packard
+00170E,Cisco Systems
+00170F,Cisco Systems
+001731,ASUSTek Computer
+001735,Intel Wireless Network Group
+00173B,Cisco Systems
+00173C,Extreme Engineering Solutions
+00173F,Belkin International
+001742,Fujitsu Limited
+00174B,Nokia Danmark A/S
+001759,Cisco Systems
+00175A,Cisco Systems
+00175C,Sharp
+00175F,Xenolink Communications
+001783,Texas Instruments
+001787,"Brother, Brother & Sons ApS"
+001788,Philips Lighting BV
+001794,Cisco Systems
+001795,Cisco Systems
+00179A,D-Link
+0017A4,Hewlett Packard
+0017A5,MediaTek
+0017AB,Nintendo
+0017B0,Nokia Danmark A/S
+0017C4,Quanta Microsystems
+0017C5,SonicWALL
+0017C9,Samsung Electronics
+0017CB,Juniper Networks
+0017D5,Samsung Electronics
+0017DF,Cisco Systems
+0017E0,Cisco Systems
+0017E3,Texas Instruments
+0017E4,Texas Instruments
+0017E5,Texas Instruments
+0017E6,Texas Instruments
+0017E7,Texas Instruments
+0017E8,Texas Instruments
+0017E9,Texas Instruments
+0017EA,Texas Instruments
+0017EB,Texas Instruments
+0017EC,Texas Instruments
+0017F2,Apple
+0017F3,Harris
+0017FA,Microsoft
+00180A,Cisco Meraki
+00180F,Nokia Danmark A/S
+001813,Sony
+001818,Cisco Systems
+001819,Cisco Systems
+00182F,Texas Instruments
+001830,Texas Instruments
+001831,Texas Instruments
+001832,Texas Instruments
+001833,Texas Instruments
+001834,Texas Instruments
+001839,Cisco-Linksys
+001842,Nokia Danmark A/S
+00184D,Netgear
+001865,Siemens Healthcare Diagnostics Manufacturing
+001868,Cisco Spvtg
+001871,Hewlett Packard
+001872,Expertise Engineering
+001873,Cisco Systems
+001874,Cisco Systems
+001882,Huawei Technologies
+001885,Motorola Solutions
+00188B,Dell
+00188D,Nokia Danmark A/S
+0018AF,Samsung Electronics
+0018B3,TEC WizHome
+0018B9,Cisco Systems
+0018BA,Cisco Systems
+0018C5,Nokia Danmark A/S
+0018DD,Silicondust Engineering
+0018DE,Intel Corporate
+0018F3,ASUSTek Computer
+0018F8,Cisco-Linksys
+0018FE,Hewlett Packard
+001900,Intelliverese - DBA Voicecom
+001906,Cisco Systems
+001907,Cisco Systems
+00191B,Sputnik Engineering AG
+00191D,Nintendo
+00191E,Beyondwiz
+001924,Lbnl  Engineering
+001925,Intelicis
+00192D,Nokia
+00192F,Cisco Systems
+001930,Cisco Systems
+001947,Cisco Spvtg
+00194B,Sagemcom Broadband SAS
+00194F,Nokia Danmark A/S
+001955,Cisco Systems
+001956,Cisco Systems
+00195B,D-Link
+001963,Sony
+001979,Nokia Danmark A/S
+00197D,Hon Hai Precision Ind.
+00197E,Hon Hai Precision Ind.
+001981,Vivox
+001987,Panasonic Mobile Communications
+00198F,Nokia Bell N.V.
+001999,Fujitsu Technology Solutions GmbH
+00199C,Ctring
+00199D,Vizio
+0019A1,LG Information & Comm.
+0019A9,Cisco Systems
+0019AA,Cisco Systems
+0019B4,Intellio
+0019B7,Nokia Danmark A/S
+0019B9,Dell
+0019BB,Hewlett Packard
+0019C5,Sony Interactive Entertainment
+0019C6,zte
+0019CB,Zyxel Communications
+0019D1,Intel Corporate
+0019D2,Intel Corporate
+0019E0,TP-Link Technologies
+0019E2,Juniper Networks
+0019E3,Apple
+0019E7,Cisco Systems
+0019E8,Cisco Systems
+0019EE,Carlo Gavazzi Controls SPA-Controls Division
+0019FD,Nintendo
+001A11,Google
+001A14,Xin Hua Control Engineering
+001A16,Nokia Danmark A/S
+001A19,Computer Engineering Limited
+001A1C,GT&T Engineering Pte
+001A1E,Hewlett Packard Enterprise
+001A2F,Cisco Systems
+001A30,Cisco Systems
+001A3F,Intelbras
+001A4B,Hewlett Packard
+001A6C,Cisco Systems
+001A6D,Cisco Systems
+001A70,Cisco-Linksys
+001A75,Sony
+001A80,Sony
+001A83,Pegasus Technologies
+001A89,Nokia Danmark A/S
+001A8A,Samsung Electronics
+001A92,ASUSTek Computer
+001A95,Hisense Mobile Communications Technoligy
+001AA0,Dell
+001AA1,Cisco Systems
+001AA2,Cisco Systems
+001AB6,Texas Instruments
+001ACD,Tidel Engineering LP
+001ADC,Nokia Danmark A/S
+001AE2,Cisco Systems
+001AE3,Cisco Systems
+001AE7,Aztek Networks
+001AE9,Nintendo
+001AEE,Shenztech
+001AFF,Wizyoung Tech.
+001B0A,Intelligent Distributed Controls
+001B0C,Cisco Systems
+001B0D,Cisco Systems
+001B11,D-Link
+001B17,Palo Alto Networks
+001B21,Intel Corporate
+001B24,Quanta Computer
+001B2A,Cisco Systems
+001B2B,Cisco Systems
+001B2F,Netgear
+001B33,Nokia Danmark A/S
+001B36,"Tsubata Engineering,Ltd. (Head Office)"
+001B38,Compal Information (Kunshan)
+001B53,Cisco Systems
+001B54,Cisco Systems
+001B59,Sony
+001B63,Apple
+001B67,Cisco Systems
+001B77,Intel Corporate
+001B78,Hewlett Packard
+001B7A,Nintendo
+001B84,Scan Engineering Telecom
+001B8F,Cisco Systems
+001B90,Cisco Systems
+001B98,Samsung Electronics
+001BA9,Brother industries
+001BAA,XenICs nv
+001BAF,Nokia Danmark A/S
+001BB2,Intellect International NV
+001BBF,Sagemcom Broadband SAS
+001BC0,Juniper Networks
+001BD3,Panasonic AVC Networks Company
+001BD4,Cisco Systems
+001BD5,Cisco Systems
+001BD7,Cisco Spvtg
+001BE9,Broadcom
+001BEA,Nintendo
+001BEE,Nokia Danmark A/S
+001BF9,Intellitect Water
+001BFC,ASUSTek Computer
+001C0E,Cisco Systems
+001C0F,Cisco Systems
+001C10,Cisco-Linksys
+001C14,VMware
+001C23,Dell
+001C25,Hon Hai Precision Ind.
+001C26,Hon Hai Precision Ind.
+001C35,Nokia Danmark A/S
+001C42,Parallels
+001C43,Samsung Electronics
+001C50,TCL Technoly Electronics (Huizhou)
+001C57,Cisco Systems
+001C58,Cisco Systems
+001C62,LG Electronics (Mobile Communications)
+001C6A,Weiss Engineering
+001C7D,Excelpoint Manufacturing Pte
+001C7E,Toshiba
+001C9A,Nokia Danmark A/S
+001CA4,Sony
+001CB0,Cisco Systems
+001CB1,Cisco Systems
+001CB3,Apple
+001CBE,Nintendo
+001CBF,Intel Corporate
+001CC0,Intel Corporate
+001CC4,Hewlett Packard
+001CD3,ZP Engineering SEL
+001CD4,Nokia Danmark A/S
+001CD6,Nokia Danmark A/S
+001CDD,Cowbell Engineering
+001CDF,Belkin International
+001CEE,Sharp
+001CF0,D-Link
+001CF6,Cisco Systems
+001CF9,Cisco Systems
+001D09,Dell
+001D0D,Sony Interactive Entertainment
+001D0F,TP-Link Technologies
+001D25,Samsung Electronics
+001D28,Sony
+001D3B,Nokia Danmark A/S
+001D40,Intel – GE Care Innovations
+001D45,Cisco Systems
+001D46,Cisco Systems
+001D4F,Apple
+001D60,ASUSTek Computer
+001D6E,Nokia Danmark A/S
+001D70,Cisco Systems
+001D71,Cisco Systems
+001D72,Wistron
+001D7E,Cisco-Linksys
+001D96,WatchGuard Video
+001D98,Nokia Danmark A/S
+001DA0,Heng Yu Electronic Manufacturing Company Limited
+001DA1,Cisco Systems
+001DA2,Cisco Systems
+001DAD,"Sinotech Engineering Consultants,  Geotechnical Enginee"
+001DB2,Hokkaido Electric Engineering
+001DB5,Juniper Networks
+001DB9,Wellspring Wireless
+001DBA,Sony
+001DBC,Nintendo
+001DD8,Microsoft
+001DD9,Hon Hai Precision Ind.
+001DE0,Intel Corporate
+001DE1,Intel Corporate
+001DE5,Cisco Systems
+001DE6,Cisco Systems
+001DE9,Nokia Danmark A/S
+001DF6,Samsung Electronics
+001DFB,Netcleus Systems
+001DFD,Nokia Danmark A/S
+001E0B,Hewlett Packard
+001E10,Huawei Technologies
+001E13,Cisco Systems
+001E14,Cisco Systems
+001E1E,Honeywell Life Safety
+001E2A,Netgear
+001E35,Nintendo
+001E3A,Nokia Danmark A/S
+001E3B,Nokia Danmark A/S
+001E45,Sony
+001E47,PT. Hariff Daya Tunggal Engineering
+001E49,Cisco Systems
+001E4A,Cisco Systems
+001E4C,Hon Hai Precision Ind.
+001E4F,Dell
+001E52,Apple
+001E58,D-Link
+001E64,Intel Corporate
+001E65,Intel Corporate
+001E67,Intel Corporate
+001E68,Quanta Computer
+001E6B,Cisco Spvtg
+001E73,zte
+001E74,Sagemcom Broadband SAS
+001E75,LG Electronics (Mobile Communications)
+001E79,Cisco Systems
+001E7A,Cisco Systems
+001E7D,Samsung Electronics
+001E8C,ASUSTek Computer
+001E8F,Canon
+001E9F,Visioneering Systems
+001EA3,Nokia Danmark A/S
+001EA4,Nokia Danmark A/S
+001EA9,Nintendo
+001EB2,LG Innotek
+001EBD,Cisco Systems
+001EBE,Cisco Systems
+001EC0,Microchip Technology
+001EC2,Apple
+001EC6,Leviton Manufacturing
+001EC9,Dell
+001ECF,Philips Electronics UK
+001ED4,Doble Engineering
+001EDC,Sony
+001EE1,Samsung Electronics
+001EE2,Samsung Electronics
+001EE5,Cisco-Linksys
+001EEC,Compal Information (Kunshan)
+001EF6,Cisco Systems
+001EF7,Cisco Systems
+001F00,Nokia Danmark A/S
+001F01,Nokia Danmark A/S
+001F07,Azteq Mobile
+001F0C,Intelligent Digital Services GmbH
+001F12,Juniper Networks
+001F16,Wistron
+001F20,Logitech Europe SA
+001F26,Cisco Systems
+001F27,Cisco Systems
+001F29,Hewlett Packard
+001F32,Nintendo
+001F33,Netgear
+001F3A,Hon Hai Precision Ind.
+001F3B,Intel Corporate
+001F3C,Intel Corporate
+001F4C,Roseman Engineering
+001F55,Honeywell Security (China)
+001F59,Kronback Tracers
+001F5B,Apple
+001F5C,Nokia Danmark A/S
+001F5D,Nokia Danmark A/S
+001F6B,LG Electronics (Mobile Communications)
+001F6C,Cisco Systems
+001F6D,Cisco Systems
+001F6E,Vtech Engineering
+001F88,FMS Force Measuring Systems AG
+001F92,Motorola Solutions
+001F95,Sagemcom Broadband SAS
+001F9D,Cisco Systems
+001F9E,Cisco Systems
+001FA7,Sony Interactive Entertainment
+001FBB,Xenatech
+001FC5,Nintendo
+001FC6,ASUSTek Computer
+001FC9,Cisco Systems
+001FCA,Cisco Systems
+001FCC,Samsung Electronics
+001FCD,Samsung Electronics
+001FCF,MSI Technology GmbH
+001FDE,Nokia Danmark A/S
+001FDF,Nokia Danmark A/S
+001FE1,Hon Hai Precision Ind.
+001FE2,Hon Hai Precision Ind.
+001FE3,LG Electronics (Mobile Communications)
+001FE4,Sony
+001FF3,Apple
+002004,Yamatake-honeywell
+00203D,Honeywell Environmental & Combustion Controls
+002075,Motorola Communication Israel
+00207B,Intel
+002092,Chess Engineering
+0020A5,API Engineering
+0020D9,"Panasonic TECHNOLOGIES,/MIECO-US"
+0020E2,Information Resource Engineering
+002108,Nokia Danmark A/S
+002109,Nokia Danmark A/S
+00210D,Samsin Innotec
+002119,Samsung Electro Mechanics
+00211B,Cisco Systems
+00211C,Cisco Systems
+002127,TP-Link Technologies
+002129,Cisco-Linksys
+002147,Nintendo
+00214C,Samsung Electronics
+002155,Cisco Systems
+002156,Cisco Systems
+002159,Juniper Networks
+00215A,Hewlett Packard
+00215C,Intel Corporate
+00215D,Intel Corporate
+00216A,Intel Corporate
+00216B,Intel Corporate
+002170,Dell
+00218A,Electronic Design and Manufacturing Company
+002191,D-Link
+00219B,Dell
+00219E,Sony
+0021A0,Cisco Systems
+0021A1,Cisco Systems
+0021AA,Nokia Danmark A/S
+0021AB,Nokia Danmark A/S
+0021AD,Nordic ID Oy
+0021BA,Texas Instruments
+0021BD,Nintendo
+0021BE,Cisco Spvtg
+0021D1,Samsung Electronics
+0021D2,Samsung Electronics
+0021D7,Cisco Systems
+0021D8,Cisco Systems
+0021E8,Murata Manufacturing
+0021E9,Apple
+0021FB,LG Electronics (Mobile Communications)
+0021FC,Nokia Danmark A/S
+0021FE,Nokia Danmark A/S
+00220C,Cisco Systems
+00220D,Cisco Systems
+002215,ASUSTek Computer
+002219,Dell
+00223A,Cisco Spvtg
+00223F,Netgear
+002241,Apple
+002243,AzureWave Technology
+002246,Evoc Intelligent Technology
+002247,DAC Engineering
+002248,Microsoft
+00224C,Nintendo
+002255,Cisco Systems
+002256,Cisco Systems
+00225F,Liteon Technology
+002264,Hewlett Packard
+002265,Nokia Danmark A/S
+002266,Nokia Danmark A/S
+002268,Hon Hai Precision Ind.
+002269,Hon Hai Precision Ind.
+00226A,Honeywell
+00226B,Cisco-Linksys
+002275,Belkin International
+002283,Juniper Networks
+002290,Cisco Systems
+002291,Cisco Systems
+002293,zte
+002298,Sony
+0022A1,Huawei Symantec Technologies
+0022A5,Texas Instruments
+0022A6,Sony Computer Entertainment America
+0022A9,LG Electronics (Mobile Communications)
+0022AA,Nintendo
+0022B0,D-Link
+0022BD,Cisco Systems
+0022BE,Cisco Systems
+0022CE,Cisco Spvtg
+0022D7,Nintendo
+0022DE,Oppo Digital
+0022E6,Intelligent Data
+0022F3,Sharp
+0022FA,Intel Corporate
+0022FB,Intel Corporate
+0022FC,Nokia Danmark A/S
+0022FD,Nokia Danmark A/S
+002304,Cisco Systems
+002305,Cisco Systems
+002312,Apple
+002314,Intel Corporate
+002315,Intel Corporate
+002318,Toshiba
+002326,Fujitsu Limited
+00232E,Kedah Electronics Engineering
+002331,Nintendo
+002332,Apple
+002333,Cisco Systems
+002334,Cisco Systems
+002339,Samsung Electronics
+00233A,Samsung Electronics
+002345,Sony
+002348,Sagemcom Broadband SAS
+00234D,Hon Hai Precision Ind.
+00234E,Hon Hai Precision Ind.
+002354,ASUSTek Computer
+002357,Pitronot Technologies and Engineering P.T.E.
+00235A,Compal Information (Kunshan)
+00235D,Cisco Systems
+00235E,Cisco Systems
+002363,Zhuhai Raysharp Technology
+002369,Cisco-Linksys
+00236C,Apple
+002376,HTC
+00237D,Hewlett Packard
+002384,GGH Engineering s.r.l.
+002386,IMI Hydronic Engineering international SA
+00238B,Quanta Computer
+002399,Samsung Electronics
+00239C,Juniper Networks
+0023AB,Cisco Systems
+0023AC,Cisco Systems
+0023AE,Dell
+0023B2,Intelligent Mechatronic Systems
+0023B4,Nokia Danmark A/S
+0023B6,Securite Communications / Honeywell
+0023BE,Cisco Spvtg
+0023C2,Samsung Electronics.
+0023CC,Nintendo
+0023CD,TP-Link Technologies
+0023D4,Texas Instruments
+0023D6,Samsung Electronics
+0023D7,Samsung Electronics
+0023D9,Banner Engineering
+0023DF,Apple
+0023EA,Cisco Systems
+0023EB,Cisco Systems
+0023F1,Sony
+0023F8,Zyxel Communications
+002401,D-Link
+002403,Nokia Danmark A/S
+002404,Nokia Danmark A/S
+002405,Dilog Nordic AB
+00240F,Ishii Tool & Engineering
+002413,Cisco Systems
+002414,Cisco Systems
+00241E,Nintendo
+002423,AzureWave Technologies (Shanghai)
+00242B,Hon Hai Precision Ind.
+00242C,Hon Hai Precision Ind.
+002436,Apple
+002437,Motorola - BSG
+00243F,Storwize
+002440,Halo Monitoring
+002444,Nintendo
+002447,Kaztek Systems
+002450,Cisco Systems
+002451,Cisco Systems
+002454,Samsung Electronics
+00245D,Terberg besturingstechniek
+00246C,Hewlett Packard Enterprise
+00246D,Weinzierl Engineering GmbH
+00247C,Nokia Danmark A/S
+00247D,Nokia Danmark A/S
+002481,Hewlett Packard
+002483,LG Electronics (Mobile Communications)
+00248C,ASUSTek Computer
+00248D,Sony Interactive Entertainment
+002490,Samsung Electronics
+002491,Samsung Electronics
+002492,"Motorola, Broadband Solutions Group"
+002497,Cisco Systems
+002498,Cisco Systems
+0024AB,A7 Engineering
+0024B2,Netgear
+0024BA,Texas Instruments
+0024BE,Sony
+0024C3,Cisco Systems
+0024C4,Cisco Systems
+0024D6,Intel Corporate
+0024D7,Intel Corporate
+0024DB,Alcohol Monitoring Systems
+0024DC,Juniper Networks
+0024E8,Dell
+0024E9,Samsung Electronics
+0024EA,iris-GmbH infrared & intelligent sensors
+0024EF,Sony
+0024F3,Nintendo
+0024F7,Cisco Systems
+0024F9,Cisco Systems
+002500,Apple
+002512,zte
+00251B,Philips CareServant
+002522,ASRock Incorporation
+002524,Lightcomm Technology
+00252E,Cisco Spvtg
+002538,"Samsung Electronics,, Memory Division"
+00253E,Sensus Metering Systems
+002545,Cisco Systems
+002546,Cisco Systems
+002547,Nokia Danmark A/S
+002548,Nokia Danmark A/S
+00254A,RingCube Technologies
+00254B,Apple
+002556,Hon Hai Precision Ind.
+002564,Dell
+002566,Samsung Electronics
+002567,Samsung Electronics
+002568,Huawei Technologies
+002569,Sagemcom Broadband SAS
+002583,Cisco Systems
+002584,Cisco Systems
+002586,TP-Link Technologies
+00259C,Cisco-Linksys
+00259E,Huawei Technologies
+0025A0,Nintendo
+0025AD,Manufacturing Resources International
+0025AE,Microsoft
+0025B3,Hewlett Packard
+0025B4,Cisco Systems
+0025B5,Cisco Systems
+0025BC,Apple
+0025BD,Italdata Ingegneria dell'Idea
+0025C2,RingBell
+0025CF,Nokia Danmark A/S
+0025D0,Nokia Danmark A/S
+0025D3,AzureWave Technology
+0025E2,Everspring Industry
+0025E5,LG Electronics (Mobile Communications)
+0025E6,Belgian Monitoring Systems bvba
+0025E7,Sony
+002608,Apple
+00260A,Cisco Systems
+00260B,Cisco Systems
+002618,ASUSTek Computer
+002621,InteliCloud Technology
+002622,Compal Information (Kunshan)
+00262A,Proxense
+00262D,Wistron
+002637,Samsung Electro Mechanics
+00264A,Apple
+002651,Cisco Systems
+002652,Cisco Systems
+002655,Hewlett Packard
+002659,Nintendo
+00265A,D-Link
+00265C,Hon Hai Precision Ind.
+00265D,Samsung Electronics
+00265E,Hon Hai Precision Ind.
+00265F,Samsung Electronics
+002668,Nokia Danmark A/S
+002669,Nokia Danmark A/S
+002675,Aztech Electronics Pte
+002688,Juniper Networks
+002691,Sagemcom Broadband SAS
+002698,Cisco Systems
+002699,Cisco Systems
+00269E,Quanta Computer
+0026AA,Kenmec Mechanical Engineering
+0026AB,Seiko Epson
+0026B0,Apple
+0026B9,Dell
+0026BB,Apple
+0026C6,Intel Corporate
+0026C7,Intel Corporate
+0026CA,Cisco Systems
+0026CB,Cisco Systems
+0026CC,Nokia Danmark A/S
+0026E2,LG Electronics (Mobile Communications)
+0026E8,Murata Manufacturing
+0026ED,zte
+0026F2,Netgear
+0026FD,Interactive Intelligence
+002709,Nintendo
+00270C,Cisco Systems
+00270D,Cisco Systems
+00270E,Intel Corporate
+002710,Intel Corporate
+002719,TP-Link Technologies
+002722,Ubiquiti
+002790,Cisco Systems
+0027E3,Cisco Systems
+0028F8,Intel Corporate
+0029C2,Cisco Systems
+002A10,Cisco Systems
+002A6A,Cisco Systems
+002B70,Samsung Electronics
+002CC8,Cisco Systems
+002EC7,Huawei Technologies
+002F5C,Cisco Systems
+003005,Fujitsu Siemens Computers
+00300A,Aztech Electronics Pte
+003012,Digital Engineering
+003019,Cisco Systems
+003024,Cisco Systems
+003034,SET Engineering
+003040,Cisco Systems
+003065,Apple
+00306E,Hewlett Packard
+003071,Cisco Systems
+003072,Intellibyte
+003078,Cisco Systems
+00307B,Cisco Systems
+003080,Cisco Systems
+003085,Cisco Systems
+003094,Cisco Systems
+003096,Cisco Systems
+0030A2,Lightner Engineering
+0030A3,Cisco Systems
+0030A7,Schweitzer Engineering
+0030AF,Honeywell GmbH
+0030B6,Cisco Systems
+0030BD,Belkin Components
+0030C1,Hewlett Packard
+0030C4,Canon Imaging Systems
+0030F2,Cisco Systems
+003126,Nokia
+003146,Juniper Networks
+003192,TP-Link Systems
+003217,Cisco Systems
+00337A,Tuya Smart
+0034DA,LG Electronics (Mobile Communications)
+0034FE,Huawei Technologies
+00351A,Cisco Systems
+0035FF,Texas Instruments
+00376D,Murata Manufacturing
+0037B7,Sagemcom Broadband SAS
+0038DF,Cisco Systems
+003A7D,Cisco Systems
+003A98,Cisco Systems
+003A99,Cisco Systems
+003A9A,Cisco Systems
+003A9B,Cisco Systems
+003A9C,Cisco Systems
+003C10,Cisco Systems
+003CC5,Wonwoo Engineering
+003DE1,Huawei Device
+003DE8,LG Electronics (Mobile Communications)
+003EE1,Apple
+00400B,Cisco Systems
+004028,Netcomm Limited
+00402D,Harris Adacom
+004040,Ring Access
+004043,Nokia Siemens Networks GmbH & KG.
+004084,Honeywell
+004096,Cisco Systems
+0040A3,Microunity Systems Engineering
+0040B0,"Bytex, Engineering"
+0040EC,Mikasa System Engineering
+0041D2,Cisco Systems
+004238,Intel Corporate
+00425A,Cisco Systems
+004268,Cisco Systems
+00451D,Cisco Systems
+00464B,Huawei Technologies
+004A77,zte
+004B0D,Huawei Device
+004B12,Espressif
+004E01,Dell
+004E35,Hewlett Packard Enterprise
+004F1A,Huawei Technologies
+005009,Philips Broadband Networks
+00500B,Cisco Systems
+00500F,Cisco Systems
+005014,Cisco Systems
+005015,Bright Star Engineering
+005019,Spring Tide Networks
+00502A,Cisco Systems
+00503E,Cisco Systems
+005040,Panasonic Electric Works
+005042,SCI Manufacturing Singapore PTE
+005050,Cisco Systems
+005053,Cisco Systems
+005054,Cisco Systems
+005056,VMware
+00506E,Corder Engineering
+005073,Cisco Systems
+005080,Cisco Systems
+005081,Murata Machinery
+00508B,Hewlett Packard
+0050A1,Carlo Gavazzi
+0050A2,Cisco Systems
+0050A7,Cisco Systems
+0050B7,Boser Technology
+0050BA,D-Link
+0050BD,Cisco Systems
+0050CE,LG International
+0050D1,Cisco Systems
+0050E2,Cisco Systems
+0050E4,Apple
+0050F0,Cisco Systems
+0050F2,Microsoft
+0050F7,Venture Manufacturing (Singapore)
+0051ED,LG Innotek
+00562B,Cisco Systems
+00566D,Huawei Device
+0056CD,Apple
+0056F1,zte
+0057C1,LG Electronics (Mobile Communications)
+0057D2,Cisco Systems
+005907,LenovoEMC Products USA
+00596C,Cisco Systems
+0059DC,Cisco Systems
+005A13,Huawei Technologies
+005B94,Apple
+005D73,Cisco Systems
+005F67,TP-Link Systems
+005F86,Cisco Systems
+005FBF,Toshiba
+006009,Cisco Systems
+00602F,Cisco Systems
+006037,NXP Semiconductors
+00603E,Cisco Systems
+006047,Cisco Systems
+006048,Dell EMC
+00604C,Sagemcom Broadband SAS
+006057,Murata Manufacturing
+00605C,Cisco Systems
+00605D,Scanivalve
+006064,Netcomm Limited
+006067,Acer Netxus
+006070,Cisco Systems
+006083,Cisco Systems
+0060A6,Particle Measuring Systems
+0060AA,Intelligent Devices (IDI)
+0060B0,Hewlett Packard
+0060E2,Quest Engineering & Development
+006151,Huawei Technologies
+006171,Apple
+006201,"Motorola Mobility, a Lenovo Company"
+00620B,Broadcom Limited
+0062EC,Cisco Systems
+006440,Cisco Systems
+006619,Huawei Device
+00664B,Huawei Technologies
+00682B,Huawei Device
+006B6F,Huawei Technologies
+006B9E,Vizio
+006BA0,Shenzhen Universal Intellisys PTE
+006BF1,Cisco Systems
+006CBC,Cisco Systems
+006D52,Apple
+006F64,Samsung Electronics
+007007,Espressif
+007147,Amazon Technologies
+0071C2,Pegatron
+0071CC,Hon Hai Precision Ind.
+007204,"Samsung Electronics, Artik"
+007278,Cisco Systems
+0072EE,Intel Corporate
+0073E0,Samsung Electronics
+007532,Integrated Engineering BV
+007686,Cisco Systems
+00778D,Cisco Systems
+0077E4,Nokia Solutions and Networks GmbH & KG
+007839,Nokia
+007888,Cisco Systems
+00789E,Sagemcom Broadband SAS
+007C2D,Samsung Electronics
+007D3B,Samsung Electronics
+007D60,Apple
+007E95,Cisco Systems
+008036,Reflex Manufacturing Systems
+008040,John Fluke Manufacturing
+008053,Intellicom
+00805F,Hewlett Packard
+008077,Brother industries
+008083,Amdahl
+0080A0,Hewlett Packard
+0080A7,Honeywell International
+0080BC,Hitachi Engineering
+0080C8,D-Link Systems
+0080D7,Fantum Engineering
+0080E1,STMicroelectronics SRL
+0080F0,Panasonic Communications
+00812A,Apple
+0081C4,Cisco Systems
+0081F9,Texas Instruments
+008320,Huawei Device
+00841E,Cisco Meraki
+008497,Shenzhen MiaoMing Intelligent Technology
+008621,Amazon Technologies
+008667,LG Innotek
+00869C,Palo Alto Networks
+008701,Samsung Electronics
+008731,Cisco Systems
+008764,Cisco Systems
+008865,Apple
+008A55,Huawei Device
+008A76,Apple
+008A96,Cisco Systems
+008E73,Cisco Systems
+008EF2,Netgear
+00900C,Cisco Systems
+009020,Philips Analytical X-RAY
+009021,Cisco Systems
+009027,Intel
+00902B,Cisco Systems
+009030,Honeywell-dating
+00903E,N.V. Philips Industrial Activities
+00905B,Raymond AND LAE Engineering
+00905F,Cisco Systems
+009061,Pacific Research & Engineering
+009069,Juniper Networks
+00906D,Cisco Systems
+00906F,Cisco Systems
+00907F,WatchGuard Technologies
+009086,Cisco Systems
+009092,Cisco Systems
+0090A6,Cisco Systems
+0090AB,Cisco Systems
+0090B1,Cisco Systems
+0090BF,Cisco Systems
+0090D9,Cisco Systems
+0090F2,Cisco Systems
+00919E,Intel Corporate
+009235,Apple
+0092A5,LG Innotek
+009337,Intel Corporate
+0094EC,Huawei Device
+0097F1,Apple
+00991D,Huawei Technologies
+009ACD,Huawei Technologies
+009AD2,Cisco Systems
+009C02,Hewlett Packard
+009CC0,vivo Mobile Communication
+009D6B,Murata Manufacturing
+009E1E,Cisco Systems
+009EC8,Xiaomi Communications
+00A040,Apple
+00A060,Acer Peripherals
+00A068,BHP Limited
+00A077,Fujitsu Nexion
+00A0BF,Wireless Data Group Motorola
+00A0C5,Zyxel Communications
+00A0C6,Qualcomm
+00A0C9,Intel
+00A0CA,Fujitsu Denso
+00A0DE,Yamaha
+00A0FB,Toray Engineering D Solutions
+00A159,LG Electronics
+00A289,Cisco Systems
+00A2EE,Cisco Systems
+00A307,Honor Device
+00A38E,Cisco Systems
+00A3D1,Cisco Systems
+00A45F,Huawei Device
+00A554,Intel Corporate
+00A5BF,Cisco Systems
+00A6CA,Cisco Systems
+00A742,Cisco Systems
+00A91D,Huawei Technologies
+00AA00,Intel
+00AA01,Intel
+00AA02,Intel
+00AA6E,Cisco Systems
+00AA70,LG Electronics (Mobile Communications)
+00AAFD,Texas Instruments
+00AB48,eero
+00AD24,D-Link International
+00ADD5,Huawei Device
+00AEFA,Murata Manufacturing
+00AF1F,Cisco Systems
+00B04A,Cisco Systems
+00B064,Cisco Systems
+00B08E,Cisco Systems
+00B0C2,Cisco Systems
+00B0D0,Dell
+00B0E1,Cisco Systems
+00B1E3,Cisco Systems
+00B362,Apple
+00B463,Ring
+00B5D0,Samsung Electronics
+00B670,Cisco Systems
+00B771,Cisco Systems
+00B8B3,Cisco Systems
+00B8B6,"Motorola Mobility, a Lenovo Company"
+00BB1C,Huawei Device
+00BB3A,Amazon Technologies
+00BB60,Intel Corporate
+00BBC1,Canon
+00BC60,Cisco Systems
+00BD3A,Nokia
+00BD3E,Vizio
+00BE3B,Huawei Technologies
+00BE43,Dell
+00BE75,Cisco Systems
+00BF61,Samsung Electronics
+00BF77,Cisco Systems
+00C02E,Netwiz
+00C030,Integrated Engineering B. V.
+00C04F,Dell
+00C078,Computer Systems Engineering
+00C08F,Panasonic Electric Works
+00C09F,Quanta Computer
+00C0CE,CEI Systems & Engineering PTE
+00C164,Cisco Systems
+00C1B1,Cisco Systems
+00C2C6,Intel Corporate
+00C30A,Xiaomi Communications
+00C3F4,Samsung Electronics
+00C52C,Juniper Networks
+00C585,Apple
+00C610,Apple
+00C84E,Hewlett Packard Enterprise
+00C88B,Cisco Systems
+00CAE0,Guangdong Oppo Mobile Telecommunications
+00CAE5,Cisco Systems
+00CB51,Sagemcom Broadband SAS
+00CC34,Juniper Networks
+00CCFC,Cisco Systems
+00CDFE,Apple
+00D006,Cisco Systems
+00D01B,Mimaki Engineering
+00D02A,Voxent Systems
+00D058,Cisco Systems
+00D05D,Intelliworxx
+00D060,Panasonic Europe
+00D063,Cisco Systems
+00D066,Wintriss Engineering
+00D079,Cisco Systems
+00D090,Cisco Systems
+00D097,Cisco Systems
+00D0B7,Intel
+00D0BA,Cisco Systems
+00D0BB,Cisco Systems
+00D0BC,Cisco Systems
+00D0C0,Cisco Systems
+00D0D3,Cisco Systems
+00D0DE,Philips Multimedia Network
+00D0E3,ELE-Chem Engineering
+00D0E4,Cisco Systems
+00D0F6,Nokia
+00D0FF,Cisco Systems
+00D49E,Intel Corporate
+00D6FE,Cisco Systems
+00D76D,Intel Corporate
+00D78F,Cisco Systems
+00D8A2,Huawei Device
+00D9D1,Sony Interactive Entertainment
+00DA27,Palo Alto Networks
+00DA55,Cisco Systems
+00DB70,Apple
+00DBDF,Intel Corporate
+00DEFB,Cisco Systems
+00DF1D,Cisco Systems
+00E000,Fujitsu Limited
+00E003,Nokia Wireless Business Commun
+00E00C,Motorola
+00E014,Cisco Systems
+00E018,ASUSTek Computer
+00E01E,Cisco Systems
+00E034,Cisco Systems
+00E04C,Realtek Semiconductor
+00E04F,Cisco Systems
+00E062,Host Engineering
+00E064,Samsung Electronics
+00E07E,Walt Disney Imagineering
+00E08F,Cisco Systems
+00E091,LG Electronics
+00E0A3,Cisco Systems
+00E0B0,Cisco Systems
+00E0F2,Arlotto Comnet
+00E0F7,Cisco Systems
+00E0F9,Cisco Systems
+00E0FC,Huawei Technologies
+00E0FE,Cisco Systems
+00E12F,Huawei Technologies
+00E16D,Cisco Systems
+00E18C,Intel Corporate
+00E3B2,Samsung Electronics
+00E406,Huawei Technologies
+00E421,Sony Interactive Entertainment
+00E7E3,zte
+00E93A,AzureWave Technology
+00EABD,Cisco Systems
+00EB2D,Sony
+00EBD5,Cisco Systems
+00EBD8,Mercusys Technologies
+00EC0A,Xiaomi Communications
+00EEAB,Cisco Systems
+00EEBD,HTC
+00F28B,Cisco Systems
+00F361,Amazon Technologies
+00F39F,Apple
+00F46F,Samsung Electronics
+00F48D,Liteon Technology
+00F4B9,Apple
+00F5FD,Huawei Technologies
+00F620,Google
+00F663,Cisco Systems
+00F76F,Apple
+00F7AD,Huawei Technologies
+00F81C,Huawei Technologies
+00F82C,Cisco Systems
+00F8CC,Sagemcom Broadband SAS
+00F952,Huawei Technologies
+00FA21,Samsung Electronics
+00FADE,"Motorola Mobility, a Lenovo Company"
+00FC8B,Amazon Technologies
+00FCBA,Cisco Systems
+00FD22,Cisco Systems
+00FD45,Hewlett Packard Enterprise
+00FEC8,Cisco Systems
+04006E,Google
+0401A1,Fortinet
+04021F,Huawei Technologies
+0403D6,Nintendo
+0404B8,China Hualu Panasonic AVC Networks
+040973,Hewlett Packard Enterprise
+040CCE,Apple
+040F66,TP-Link Systems
+04106B,Xiaomi Communications
+04137A,Apple
+041471,Huawei Technologies
+041552,Apple
+04180F,Samsung Electronics
+041892,Huawei Technologies
+0418D6,Ubiquiti
+041B6D,LG Electronics (Mobile Communications)
+041BBA,Samsung Electronics
+041DC7,zte
+041E64,Apple
+041FB8,vivo Mobile Communication
+042084,zte
+04209A,Panasonic AVC Networks Company
+042322,Texas Instruments
+042405,Guangdong Oppo Mobile Telecommunications
+0425C5,Huawei Technologies
+0425E8,Texas Instruments
+0425F0,Nokia
+042665,Apple
+042728,Microsoft
+042758,Huawei Technologies
+04292E,Samsung Electronics
+042AE2,Cisco Systems
+042EC1,Apple
+043201,Broadcom Limited
+04331F,Huawei Device
+043389,Huawei Technologies
+0433C2,Intel Corporate
+0434CF,Apple
+0434F6,Motorola (Wuhan) Mobility Technologies Communication
+043D6E,Nokia
+0441A5,Apple
+04421A,ASUSTek Computer
+044665,Murata Manufacturing
+044707,Texas Instruments
+04472A,Palo Alto Networks
+04489A,Apple
+04495D,Huawei Device
+044A6C,Huawei Technologies
+044BB1,Huawei Device
+044BED,Apple
+044EAF,LG Innotek
+044F17,Humax
+044F4C,Huawei Technologies
+0452C7,Bose
+0452F3,Apple
+045453,Apple
+0455B8,Huawei Technologies
+045665,Nokia Shanghai Bell
+0456E5,Intel Corporate
+045A95,Nokia
+045C6C,Juniper Networks
+045D4B,Sony
+045FB9,Cisco Systems
+046273,Cisco Systems
+0463D0,Huawei Device
+0464FA,Dell
+046761,Beijing Xiaomi Mobile Software
+046865,Apple
+04698F,Juniper Networks
+0469F8,Apple
+046C59,Intel Corporate
+046C9D,Cisco Systems
+046ECB,zte
+046F00,LG Electronics
+047295,Apple
+0472EF,Apple
+04749E,Huawei Technologies
+047503,Huawei Technologies
+0476B0,Cisco Systems
+047970,Huawei Technologies
+047975,Honor Device
+0479B7,Texas Instruments
+047A0B,Beijing Xiaomi Electronics
+047AAE,Huawei Device
+047D7B,Quanta Computer
+048308,Espressif
+04885F,Huawei Technologies
+048AE1,Flextronics Manufacturing(Zhuhai)CO.
+048C16,Huawei Technologies
+048C9A,Huawei Device
+049162,Microchip Technology
+049226,ASUSTek Computer
+049573,zte
+0495E6,"Tenda Technology,Ltd.Dongguan branch"
+0499B9,Apple
+0499BB,Apple
+049B9C,Eadingcore  Intelligent Technology
+049D05,Apple
+049FCA,Huawei Technologies
+04A151,Netgear
+04A316,Texas Instruments
+04A526,Nokia
+04A6C8,Intel Corporate
+04A741,Cisco Systems
+04A81C,Huawei Technologies
+04A82A,Nokia
+04AE47,Beijing Xiaomi Mobile Software
+04B0E7,Huawei Technologies
+04B167,Xiaomi Communications
+04B1A1,Samsung Electronics
+04B247,Espressif
+04B429,Samsung Electronics
+04B5B2,Apple
+04B9E3,Samsung Electronics
+04BA1C,Huawei Device
+04BA8D,Samsung Electronics
+04BAD6,D-Link
+04BC6D,Apple
+04BD70,Huawei Technologies
+04BD88,Hewlett Packard Enterprise
+04BD97,Cisco Systems
+04BDBF,Samsung Electronics
+04BE58,Huawei Technologies
+04BF1B,Dell
+04BF6D,Zyxel Communications
+04BFD5,Apple
+04C06F,Huawei Technologies
+04C1D8,Huawei Device
+04C23E,HTC
+04C241,Nokia
+04C461,Murata Manufacturing
+04C5A4,Cisco Systems
+04C807,Xiaomi Communications
+04C845,TP-Link Systems
+04C8B0,Google
+04CAED,Huawei Technologies
+04CB01,Samsung Electronics
+04CCBC,Huawei Technologies
+04CE7E,NXP France Semiconductors France
+04CF4B,Intel Corporate
+04CF8C,"Xiaomi Electronics,CO."
+04D13A,Xiaomi Communications
+04D395,"Motorola Mobility, a Lenovo Company"
+04D3B0,Intel Corporate
+04D3B5,Huawei Device
+04D3CF,Apple
+04D4C4,ASUSTek Computer
+04D590,Fortinet
+04D6AA,Samsung Electro-mechanics(Thailand)
+04D9C8,Hon Hai Precision Industry
+04D9F5,ASUSTek Computer
+04DA28,Chongqing Zhouhai Intelligent Technology
+04DAD2,Cisco Systems
+04DB56,Apple
+04DBD9,Guangdong Oppo Mobile Telecommunications
+04E31A,Sagemcom Broadband SAS
+04E387,Cisco Systems
+04E451,Texas Instruments
+04E4B6,Samsung Electronics
+04E536,Apple
+04E598,Xiaomi Communications
+04E795,Huawei Technologies
+04E8B9,Intel Corporate
+04EA56,Intel Corporate
+04EB40,Cisco Systems
+04ECD8,Intel Corporate
+04ED33,Intel Corporate
+04EE03,Texas Instruments
+04F03E,Huawei Device
+04F0EE,Intel Corporate
+04F13E,Apple
+04F169,Huawei Device
+04F352,Huawei Technologies
+04F4BC,Xena Networks
+04F778,Sony Interactive Entertainment
+04F7E4,Apple
+04F938,Huawei Technologies
+04F9F8,TP-Link Technologies
+04FE31,Samsung Electronics
+04FE7F,Cisco Systems
+04FE8D,Huawei Technologies
+04FEA1,Fihonest communication
+04FF08,Huawei Device
+080007,Apple
+080009,Hewlett Packard
+08000A,Nestar Systems Incorporated
+080016,Barrister Info SYS
+08001B,Dell EMC
+08001F,Sharp
+080023,Panasonic Communications
+080027,Oracle VirtualBox virtual NIC
+080028,Texas Instruments
+080046,Sony
+08006F,Philips Apeldoorn
+080072,Xerox Univ Grant Program
+080205,Huawei Technologies
+08023C,Samsung Electronics
+08028E,Netgear
+080342,Palo Alto Networks
+0804B4,Texas Instruments
+080581,Roku
+0805E2,Juniper Networks
+0808C2,Samsung Electronics
+080FE5,Cisco Systems
+081093,Samsung Electronics
+081196,Intel Corporate
+0812A5,Amazon Technologies
+08152F,"Samsung Electronics, Artik"
+0816E3,Huawei Technologies
+081735,Cisco Systems
+081814,Hewlett Packard Enterprise
+08181A,zte
+0819A6,Huawei Technologies
+081AFD,Huawei Device
+081C6E,Xiaomi Communications
+081F71,TP-Link Technologies
+081FF3,Cisco Systems
+0821EF,Samsung Electronics
+0823B2,vivo Mobile Communication
+0823C6,Huawei Technologies
+082525,Xiaomi Communications
+082573,Apple
+082697,Zyxel Communications
+08276B,Huawei Device
+082CB6,Apple
+082E36,Huawei Device
+082E5F,Hewlett Packard
+082FE9,Huawei Technologies
+08306B,Palo Alto Networks
+08318B,Huawei Technologies
+0831A4,Huawei Device
+08357D,Microsoft
+0836C9,Netgear
+08373D,Samsung Electronics
+083869,Hong Kong AMobile Intelligent Limited Taiwan Branch
+0838E6,Motorola (Wuhan) Mobility Technologies Communication
+083A2F,Guangzhou Juan Intelligent Tech Joint Stock
+083A8D,Espressif
+083AF2,Espressif
+083D88,Samsung Electronics
+083E5D,Sagemcom Broadband SAS
+083E8E,Hon Hai Precision Ind.
+083F21,"Motorola Mobility, a Lenovo Company"
+083F76,Intellian Technologies
+083FBC,zte
+0840F3,"Tenda Technology,Ltd.Dongguan branch"
+084473,zte
+0845D1,Cisco Systems
+08474C,Nokia
+0847D0,Nokia Shanghai Bell
+084ACF,Guangdong Oppo Mobile Telecommunications
+084F0A,Huawei Technologies
+084FA9,Cisco Systems
+084FF9,Cisco Systems
+085104,Huawei Device
+08569B,WiZ
+085700,TP-Link Technologies
+0857FB,Amazon Technologies
+085A11,D-Link International
+085B0E,Fortinet
+085BD6,Intel Corporate
+085C1B,Huawei Technologies
+085D53,Apple
+08606E,ASUSTek Computer
+086083,zte
+086202,Apple
+086266,ASUSTek Computer
+086361,Huawei Technologies
+086518,Apple
+08661F,Palo Alto Networks
+086698,Apple
+08674E,Hisense broadband multimedia technology
+086A0B,Cisco Meraki
+086AC5,Intel Corporate
+086AE5,Amazon Technologies
+086D41,Apple
+086E9C,Huawei Device
+087045,Apple
+087073,Huawei Technologies
+08711C,Cisco Meraki
+087190,Intel Corporate
+087402,Apple
+087671,Juniper Networks
+087808,Samsung Electronics
+08798C,Huawei Technologies
+087A4C,Huawei Technologies
+087B12,Sagemcom Broadband SAS
+087B87,Cisco Systems
+087C39,Amazon Technologies
+087C43,Huawei Device
+087F98,vivo Mobile Communication
+088039,Cisco Spvtg
+0881B2,Logitech (China) Technology
+0881F4,Juniper Networks
+08849D,Amazon Technologies
+0884FB,Honor Device
+08863B,Belkin International
+0887C7,Apple
+088AF1,Mercusys Technologies
+088BC8,Google
+088C2C,Samsung Electronics
+088E90,Intel Corporate
+088EDC,Apple
+088FC3,Compal Information (Kunshan)
+089115,Amazon Technologies
+0891A3,Amazon Technologies
+089204,Dell
+089272,Espressif
+089356,Huawei Technologies
+0894EC,Huawei Device
+0894EF,Wistron Infocomm (Zhongshan)
+089542,Apple
+0896AD,Cisco Systems
+089707,Cisco Systems
+089734,Hewlett Packard Enterprise
+089798,Compal Information (Kunshan)
+089AC7,zte
+089BB9,Nokia Solutions and Networks GmbH & KG
+089BF1,eero
+089C86,Nokia Shanghai Bell
+089DF4,Intel Corporate
+089E01,Quanta Computer
+089E08,Google
+089E84,Huawei Technologies
+08A5DF,Samsung Electronics
+08A6BC,Amazon Technologies
+08A6F7,Espressif
+08A842,Huawei Device
+08A95A,AzureWave Technology
+08AA55,"Motorola Mobility, a Lenovo Company"
+08AA89,zte
+08AED6,Samsung Electronics
+08B258,Juniper Networks
+08B339,Xiaomi Communications
+08B3AF,vivo Mobile Communication
+08B3D6,Huawei Device
+08B4B1,Google
+08B4D2,Intel Corporate
+08B61F,Espressif
+08BA5F,Qingdao Hisense Electronics
+08BD43,Netgear
+08BFA0,Samsung Electronics
+08BFB8,ASUSTek Computer
+08C021,Huawei Technologies
+08C06C,Huawei Device
+08C224,Amazon Technologies
+08C3B3,TCL King Electrical Appliances(Huizhou)Co.
+08C5E1,Samsung Electro-mechanics(Thailand)
+08C729,Apple
+08C7B5,Apple
+08CC27,"Motorola Mobility, a Lenovo Company"
+08CC68,Cisco Systems
+08CCA7,Cisco Systems
+08D09F,Cisco Systems
+08D0B7,Qingdao Hisense Communications
+08D1F9,Espressif
+08D23E,Intel Corporate
+08D40C,Intel Corporate
+08D42B,Samsung Electronics
+08D46A,LG Electronics (Mobile Communications)
+08D593,Texas Instruments
+08D59D,Sagemcom Broadband SAS
+08D945,Huawei Technologies
+08DD03,Guangdong Oppo Mobile Telecommunications
+08DF1F,Bose
+08E021,Honor Device
+08E5DA,Nanjing Fujitsu Computer Products
+08E63B,zte
+08E689,Apple
+08E6C9,Business-intelligence of Oriental Nations
+08E7E5,Huawei Device
+08E84F,Huawei Technologies
+08EB21,Intel Corporate
+08EB74,Humax
+08EBF6,Huawei Technologies
+08ECA9,Samsung Electronics
+08ECF5,Cisco Systems
+08EDB9,Hon Hai Precision Ind.
+08EE8B,Samsung Electronics
+08F01E,eero
+08F1B3,Cisco Meraki
+08F1EA,Hewlett Packard Enterprise
+08F3FB,Cisco Systems
+08F458,Huawei Device
+08F4AB,Apple
+08F4F0,Cisco Systems
+08F606,zte
+08F69C,Apple
+08F6F8,GET Engineering
+08F8BC,Apple
+08F9E0,Espressif
+08FA28,Huawei Technologies
+08FA79,vivo Mobile Communication
+08FC88,Samsung Electronics
+08FD0E,Samsung Electronics
+08FD58,Huawei Technologies
+08FF44,Apple
+0C014B,zte
+0C01A5,zte
+0C02BD,Samsung Electronics
+0C0535,Juniper Systems
+0C07DF,Xiaomi Communications
+0C07F3,Huawei Technologies
+0C08B4,Humax
+0C0ADF,Texas Instruments
+0C0E76,D-Link International
+0C0ECB,Huawei Device
+0C1167,Cisco Systems
+0C1262,zte
+0C1420,Samsung Electronics
+0C1539,Apple
+0C1563,Apple
+0C1773,Huawei Device
+0C184E,Huawei Technologies
+0C19F8,Apple
+0C1C1A,eero
+0C1C31,Mercusys Technologies
+0C1C57,Texas Instruments
+0C1DAF,Xiaomi Communications
+0C20D3,vivo Mobile Communication
+0C2369,Honeywell SPS
+0C238D,Huawei Technologies
+0C2724,Cisco Systems
+0C29EF,Dell
+0C2C54,Huawei Technologies
+0C2E57,Huawei Technologies
+0C2FB0,Samsung Electronics
+0C3021,Apple
+0C31DC,Huawei Technologies
+0C323A,Samsung Electronics
+0C3526,Microsoft
+0C354F,Nokia
+0C3623,Nokia Shanghai Bell
+0C3747,zte
+0C37DC,Huawei Technologies
+0C3B50,Apple
+0C3E9F,Apple
+0C413E,Microsoft
+0C41E9,Huawei Technologies
+0C43F9,Amazon Technologies
+0C44C0,zte
+0C45BA,Huawei Technologies
+0C47C9,Amazon Technologies
+0C4885,LG Electronics (Mobile Communications)
+0C4B48,Nokia
+0C4B54,TP-Link Technologies
+0C4BEE,Texas Instruments
+0C4DE9,Apple
+0C4EA0,Espressif
+0C4F9B,Huawei Technologies
+0C5101,Apple
+0C517E,Apple
+0C53B7,Apple
+0C5415,Intel Corporate
+0C54A5,Pegatron
+0C54B9,Nokia
+0C599C,Juniper Networks
+0C6046,vivo Mobile Communication
+0C6076,Hon Hai Precision Ind.
+0C61CF,Texas Instruments
+0C659A,Panasonic Automotive Systems Company of America
+0C6743,Huawei Technologies
+0C6803,Cisco Systems
+0C6AC4,Apple
+0C6F8B,Apple
+0C7043,Sony Interactive Entertainment
+0C704A,Huawei Technologies
+0C715D,Samsung Electronics
+0C7165,"Motorola Mobility, a Lenovo Company"
+0C722C,TP-Link Technologies
+0C72D9,zte
+0C74C2,Apple
+0C75BD,Cisco Systems
+0C771A,Apple
+0C7A15,Intel Corporate
+0C7BC8,Cisco Meraki
+0C7C28,Nokia Solutions and Networks GmbH & KG
+0C7DB0,"Motorola Mobility, a Lenovo Company"
+0C802F,Murata Manufacturing
+0C8063,TP-Link Technologies
+0C8126,Juniper Networks
+0C8268,TP-Link Technologies
+0C8306,Huawei Device
+0C839A,Huawei Device
+0C8408,Huawei Technologies
+0C84DC,Hon Hai Precision Ind.
+0C8509,Shen Zhen Tenda Technology
+0C8525,Cisco Systems
+0C85E1,Apple
+0C8610,Juniper Networks
+0C8832,Nokia Solutions and Networks India Private Limited
+0C8910,Samsung Electronics
+0C8B7D,Vizio
+0C8B95,Espressif
+0C8BA2,Huawei Technologies
+0C8BFD,Intel Corporate
+0C8DCA,Samsung Electronics
+0C8DDB,Cisco Meraki
+0C8FFF,Huawei Technologies
+0C9043,Realme Chongqing Mobile Telecommunications
+0C9192,Intel Corporate
+0C938F,Guangdong Oppo Mobile Telecommunications
+0C93A5,eero
+0C96BF,Huawei Technologies
+0C975F,Hewlett Packard Enterprise
+0C9838,Xiaomi Communications
+0C9A3C,Intel Corporate
+0C9D92,ASUSTek Computer
+0CA3B2,Apple
+0CA8A7,Samsung Electronics
+0CAC8A,Sagemcom Broadband SAS
+0CAE39,Intel Corporate
+0CAE7D,Texas Instruments
+0CAF31,Cisco Systems
+0CB2B7,Texas Instruments
+0CB319,Samsung Electronics
+0CB34F,Shenzhen Xiaoqi Intelligent Technology
+0CB4A4,Xintai Automobile Intelligent Network Technology
+0CB527,Huawei Technologies
+0CB5B3,Huawei Device
+0CB6D2,D-Link International
+0CB787,Huawei Technologies
+0CB789,Honor Device
+0CB78E,Huawei Device
+0CB815,Espressif
+0CB983,Honor Device
+0CBC9F,Apple
+0CBD75,Guangdong Oppo Mobile Telecommunications
+0CBEF1,Huawei Device
+0CC413,Google
+0CC56C,Apple
+0CC66A,Nokia
+0CC6CC,Huawei Technologies
+0CC6FD,Xiaomi Communications
+0CC763,eero
+0CC98A,Intel Corporate
+0CCB85,"Motorola Mobility, a Lenovo Company"
+0CCC5D,Apple
+0CCFD1,Springwave
+0CD0F8,Cisco Systems
+0CD292,Intel Corporate
+0CD5D3,Cisco Systems
+0CD6BD,Huawei Technologies
+0CD746,Apple
+0CD996,Cisco Systems
+0CDBEA,Apple
+0CDC7E,Espressif
+0CDC91,Amazon Technologies
+0CDD24,Intel Corporate
+0CDDEF,Nokia
+0CDFA4,Samsung Electronics
+0CE0DC,Samsung Electronics
+0CE441,Apple
+0CE4A0,Huawei Device
+0CE5A1,Apple
+0CE5B5,Huawei Technologies
+0CE67C,Realme Chongqing Mobile Telecommunications
+0CE725,Microsoft
+0CEA14,Ubiquiti
+0CEC80,Texas Instruments
+0CEC8D,"Motorola Mobility, a Lenovo Company"
+0CEDC8,Xiaomi Communications
+0CEE99,Amazon Technologies
+0CEEE6,Hon Hai Precision Ind.
+0CEF15,TP-Link Systems
+0CF346,Xiaomi Communications
+0CF5A4,Cisco Systems
+0CFC18,Huawei Technologies
+0CFE45,Sony Interactive Entertainment
+100020,Apple
+10003B,Espressif
+100177,Huawei Technologies
+1002B5,Intel Corporate
+100501,Pegatron
+1005CA,Cisco Systems
+1005E1,Nokia
+10061C,Espressif
+100645,Sagemcom Broadband SAS
+1006ED,Cisco Systems
+1007B6,Samsung Electronics
+10082C,Texas Instruments
+1008B1,Hon Hai Precision Ind.
+1009F9,Amazon Technologies
+100BA9,Intel Corporate
+100C6B,Netgear
+100D7F,Netgear
+100D8C,Huawei Device
+100E7E,Juniper Networks
+101081,zte
+101212,Vivo International
+1012D0,zte
+1016B1,Guangdong Oppo Mobile Telecommunications
+101B54,Huawei Technologies
+101C0C,Apple
+101D6E,Hewlett Packard Enterprise
+101DC0,Samsung Electronics
+101F74,Hewlett Packard
+1020BA,Espressif
+102407,Huawei Technologies
+1027F5,TP-Link Systems
+102959,Apple
+1029AB,Samsung Electronics
+102AB3,Xiaomi Communications
+102B1C,"Motorola Mobility, a Lenovo Company"
+102B41,Samsung Electronics
+102BAA,Sagemcom Broadband SAS
+102E00,Intel Corporate
+102EAF,Texas Instruments
+102F6B,Microsoft
+102FCA,Apple
+103025,Apple
+103047,Samsung Electronics
+10321D,Huawei Technologies
+10322C,Murata Manufacturing
+10327E,Huawei Device
+103917,Samsung Electronics
+10394E,Hisense broadband multimedia technology
+1039E9,Juniper Networks
+103B59,Samsung Electronics
+103C59,zte
+103D1C,Intel Corporate
+103F44,Xiaomi Communications
+1040F3,Apple
+10417F,Apple
+104210,Apple
+104400,Huawei Technologies
+104738,Nokia Shanghai Bell
+104780,Huawei Technologies
+104A7D,Intel Corporate
+104D77,Innovative Computer Engineering
+104F58,Hewlett Packard Enterprise
+104FA8,Sony
+105107,Intel Corporate
+105172,Huawei Technologies
+1051DB,Espressif
+10521C,Espressif
+1052BD,Huawei Technologies
+105725,Cisco Systems
+105932,Roku
+105A17,Tuya Smart
+105A95,TP-Link Systems
+105DDC,Huawei Device
+105F49,Cisco Spvtg
+105FAD,Intel Corporate
+10604B,Hewlett Packard
+1062E5,Hewlett Packard
+1062EB,D-Link International
+1063C8,Liteon Technology
+106530,Dell
+1067A3,Huawei Technologies
+106838,AzureWave Technology
+10683F,LG Electronics (Mobile Communications)
+107100,Huawei Device
+1071B3,Zyxel Communications
+1071FA,Guangdong Oppo Mobile Telecommunications
+10746F,Motorola Solutions Malaysia SDN. BHD.
+1077B1,Samsung Electronics
+107A86,U&U Engineering
+107B44,ASUSTek Computer
+107BCE,Nokia
+107BEF,Zyxel Communications
+107C61,ASUSTek Computer
+107D1A,Dell
+107DC8,Apple
+1082D7,Realme Chongqing Mobile Telecommunications
+1086F4,Huawei Device
+1088D3,Huawei Technologies
+1089FB,Samsung Electronics
+108A7B,Nokia
+108CCF,Cisco Systems
+108EE0,Samsung Electronics
+108FFE,Huawei Technologies
+109166,Shenzhen Yinwang Intelligent Technologies
+1091A8,Espressif
+1091D1,Intel Corporate
+109266,Samsung Electronics
+1093E9,Apple
+109497,Logitech Hong Kong
+1094BB,Apple
+1094EF,Huawei Technologies
+10961D,NXP USA
+109693,Amazon Technologies
+1096C6,Cisco Systems
+1097BD,Espressif
+109819,Dell
+109826,Nokia
+109836,Dell
+1098C3,Murata Manufacturing
+109ADD,Apple
+109D7A,Huawei Device
+109F41,Apple
+109F4F,New H3C Intelligence Terminal
+10A1DA,Apple
+10A2D3,Apple
+10A30F,Huawei Technologies
+10A4DA,Huawei Technologies
+10A51D,Intel Corporate
+10A5D0,Murata Manufacturing
+10A829,Cisco Systems
+10A879,Intel Corporate
+10ABC9,Samsung Electronics
+10AE60,Amazon Technologies
+10B1F8,Huawei Technologies
+10B232,Qingdao Intelligent&Precise Electronics
+10B3C6,Cisco Systems
+10B3D5,Cisco Systems
+10B3D6,Cisco Systems
+10B41D,Espressif
+10B588,Apple
+10B9C4,Apple
+10BC36,Huawei Device
+10BC97,vivo Mobile Communication
+10BD18,Cisco Systems
+10BD3A,Apple
+10BDA3,Espressif
+10BEF5,D-Link International
+10BF48,ASUSTek Computer
+10BF67,Amazon Technologies
+10C172,Huawei Technologies
+10C37B,ASUSTek Computer
+10C3AB,Huawei Technologies
+10C4CA,Humax
+10C595,Lenovo
+10C61F,Huawei Technologies
+10C735,Microsoft
+10C753,Qingdao Intelligent&Precise Electronics
+10CABF,Texas Instruments
+10CB33,NXP Semiconductors Taiwan
+10CD54,Huawei Technologies
+10CE02,Amazon Technologies
+10CEA9,Texas Instruments
+10CEE9,Apple
+10CF0F,Apple
+10D0AB,zte
+10D38A,Samsung Electronics
+10D542,Samsung Electronics
+10D561,Tuya Smart
+10D7B0,Sagemcom Broadband SAS
+10D9A2,Google
+10DA43,Netgear
+10DA49,Huawei Device
+10DA63,Apple
+10DDB1,Apple
+10E2C9,Apple
+10E376,Cisco Systems
+10E4C2,Samsung Electronics
+10E77A,STMicrolectronics International NV
+10E7C6,Hewlett Packard
+10E878,Nokia
+10E953,Huawei Device
+10EA59,Cisco Spvtg
+10EC81,Samsung Electronics
+10EDC8,NXP Semiconductors Taiwan
+10F005,Intel Corporate
+10F1F2,LG Electronics (Mobile Communications)
+10F311,Cisco Systems
+10F605,Realme Chongqing Mobile Telecommunications
+10F60A,Intel Corporate
+10F681,vivo Mobile Communication
+10F920,Cisco Systems
+10F96F,LG Electronics (Mobile Communications)
+10F9EE,Nokia
+10FC33,Huawei Device
+10FEED,TP-Link Technologies
+14007D,zte
+140152,Samsung Electronics
+1402EC,Hewlett Packard Enterprise
+140589,"Motorola Mobility, a Lenovo Company"
+140808,Espressif
+1409B4,zte
+1409DC,Huawei Technologies
+140AC5,Amazon Technologies
+140B9E,Samsung Electronics
+140F42,Nokia
+14109F,Apple
+141333,AzureWave Technology
+1413FB,Huawei Technologies
+14147D,Apple
+14169D,Cisco Systems
+141826,Nokia
+141844,Xenon Smart Teknoloji
+141877,Dell
+1418C3,Intel Corporate
+141923,Cisco Systems
+141A97,Apple
+141AA3,"Motorola Mobility, a Lenovo Company"
+141BA0,Apple
+141BF0,Intellimedia Systems
+141F78,Samsung Electronics
+142004,zte
+14205E,Apple
+14223B,Google
+1422DB,eero
+14230A,Huawei Technologies
+1423F2,Broadcom Limited
+1423F3,Broadcom Limited
+142876,Apple
+142B2F,Espressif
+142D27,Hon Hai Precision Ind.
+142D4D,Apple
+142E43,Hisense broadband multimedia technology
+143004,Huawei Technologies
+1430C6,"Motorola Mobility, a Lenovo Company"
+1432D1,Samsung Electronics
+14335C,Espressif
+143375,Zyxel Communications
+1435B7,Apple
+143605,Nokia
+14360E,Zyxel Communications
+1436C6,Lenovo Mobile Communication Technology
+143A9A,Hon Hai Precision Industry
+143B42,Realfit(Shenzhen) Intelligent Technology
+143B51,Huawei Device
+143CC3,Huawei Technologies
+143E60,Nokia
+143EBF,zte
+143FA6,Sony Home Entertainment&Sound Products
+144146,Honeywell (China)
+1442FC,Texas Instruments
+144658,Huawei Technologies
+14472D,Guangdong Oppo Mobile Telecommunications
+144920,Huawei Technologies
+1449C5,Huawei Device
+1449D4,Xiaomi Communications
+1449E0,Samsung Electro-mechanics(Thailand)
+144F8A,Intel Corporate
+144FF0,NXP Semiconductors Taiwan
+145051,Sharp
+145120,Huawei Device
+145594,Huawei Device
+1455B9,Nokia Solutions and Networks GmbH & KG
+14563A,Huawei Device
+14568E,Samsung Electronics
+14579F,Huawei Technologies
+1458D0,Hewlett Packard
+1459C0,Netgear
+145A05,Apple
+145AFC,Liteon Technology
+145E69,Guangdong Oppo Mobile Telecommunications
+145EBC,Huawei Technologies
+145F94,Huawei Technologies
+146080,zte
+1460CB,Apple
+1461A4,Honor Device
+146393,Espressif
+14656A,Huawei Technologies
+146B9A,zte
+14755B,Intel Corporate
+147590,TP-Link Technologies
+147740,Huawei Device
+147AE4,Apple
+147BAC,Nokia
+147DC5,Murata Manufacturing
+147DDA,Apple
+147E19,Hewlett Packard Enterprise
+147F0F,Texas Instruments
+147F67,LG Innotek
+147FCE,Apple
+148473,Cisco Systems
+148509,Apple
+14857F,Intel Corporate
+148692,TP-Link Technologies
+14876A,Apple
+1488E6,Apple
+1489CB,Huawei Technologies
+1489FD,Samsung Electronics
+148C4A,Huawei Technologies
+148F79,Apple
+148FC6,Apple
+14907A,Beijing Xiaomi Mobile Software
+149138,Amazon Technologies
+149182,Belkin International
+14946C,Apple
+1495CE,Apple
+1496E5,Samsung Electronics
+149877,Apple
+14993E,Xiaomi Communications
+1499E2,Apple
+149A10,Microsoft
+149AA3,Huawei Technologies
+149B2F,JiangSu ZhongXie Intelligent Technology
+149BF3,Guangdong Oppo Mobile Telecommunications
+149CEF,Texas Instruments
+149D09,Huawei Technologies
+149D99,Apple
+149ECF,Dell
+149F3C,Samsung Electronics
+149F43,Cisco Meraki
+149FE8,Lenovo Mobile Communication Technology
+14A0F8,Huawei Technologies
+14A2A0,Cisco Systems
+14A32F,Huawei Device
+14A364,Samsung Electronics
+14A3B4,Huawei Device
+14A51A,Huawei Technologies
+14AB02,Huawei Technologies
+14ABC5,Intel Corporate
+14ABEC,Hewlett Packard Enterprise
+14AE68,KLG Smartec
+14B31F,Dell
+14B3A1,Juniper Networks
+14B484,Samsung Electronics
+14B5CD,Liteon Technology
+14B903,Huawei Technologies
+14B968,Huawei Technologies
+14BB6E,Samsung Electronics
+14BC68,Cisco Systems
+14BD61,Apple
+14C126,Nokia
+14C14E,Google
+14C19F,Espressif
+14C213,Apple
+14C67D,Vizio
+14C697,Guangdong Oppo Mobile Telecommunications
+14C88B,Apple
+14C913,LG Electronics
+14CA56,zte
+14CB65,Microsoft
+14CC20,TP-Link Technologies
+14CF92,TP-Link Technologies
+14D00D,Apple
+14D11F,Huawei Technologies
+14D169,Huawei Technologies
+14D19E,Apple
+14D424,AzureWave Technology
+14D64D,D-Link International
+14D864,TP-Link Technologies
+14D881,Beijing Xiaomi Mobile Software
+14DAB9,Huawei Device
+14DAE9,ASUSTek Computer
+14DD9C,vivo Mobile Communication
+14DDA9,ASUSTek Computer
+14DE39,Huawei Device
+14E01D,Samsung Electronics
+14E22A,Cisco Systems
+14E6E4,TP-Link Technologies
+14EB08,Huawei Technologies
+14EBB6,TP-Link Systems
+14F287,Apple
+14F42A,Samsung Electronics
+14F65A,Xiaomi Communications
+14F6D8,Intel Corporate
+14FB70,Huawei Device
+14FEB5,Dell
+18002D,Sony
+1801F1,Xiaomi Communications
+18022D,Huawei Technologies
+1802AE,vivo Mobile Communication
+180373,Dell
+180403,vivo Mobile Communication
+1804ED,Texas Instruments
+180675,Dilax Intelcom GmbH
+1806FF,Acer Computer(Shanghai) Limited.
+180B1B,Amazon Technologies
+180BD0,Huawei Technologies
+180C7A,Sagemcom Broadband SAS
+180CAC,Canon
+180D2C,Intelbras
+180F76,D-Link International
+18132D,zte
+181456,Nokia
+1814AE,Nokia
+1816C9,Samsung Electronics
+1819D6,Samsung Electronics
+181DEA,Intel Corporate
+181E78,Sagemcom Broadband SAS
+181EB0,Samsung Electronics
+182012,Aztech Associates
+182032,Apple
+182195,Samsung Electronics
+18227E,Samsung Electronics
+182649,Intel Corporate
+182654,Samsung Electronics
+182666,Samsung Electronics
+182A57,Huawei Technologies
+182A7B,Nintendo
+182AD3,Juniper Networks
+182C65,Texas Instruments
+18300C,Hisense Electric
+1831BF,ASUSTek Computer
+183386,Huawei Technologies
+18339D,Cisco Systems
+183451,Apple
+183A2D,Samsung Electronics
+183CB7,Huawei Device
+183D5E,Huawei Technologies
+183DA2,Intel Corporate
+183EEF,Apple
+183F47,Samsung Electronics
+183F70,Apple
+1844E6,zte
+184516,Texas Instruments
+184617,Samsung Electronics
+1848BE,Amazon Technologies
+1848CA,Murata Manufacturing
+184A53,Apple
+184E16,Samsung Electronics
+184ECB,Samsung Electronics
+184F32,Hon Hai Precision Ind.
+185345,Nokia
+1854CF,Samsung Electronics
+18550F,Cisco Spvtg
+1855E3,Apple
+185644,Huawei Technologies
+185680,Intel Corporate
+1856C3,Apple
+185933,Cisco Spvtg
+185936,Xiaomi Communications
+1859F5,Cisco Systems
+185A58,Dell
+185B00,Nokia
+185BB3,Samsung Electronics
+185E0B,zte
+185E0F,Intel Corporate
+185F27,"Motorola Mobility, a Lenovo Company"
+186024,Hewlett Packard
+18622C,Sagemcom Broadband SAS
+1862E4,Texas Instruments
+186472,Hewlett Packard Enterprise
+186590,Apple
+1866DA,Dell
+1867B0,Samsung Electronics
+18686A,zte
+186945,TP-Link Systems
+1869D4,Samsung Electronics
+1869D8,Tuya Smart
+186A81,Sagemcom Broadband SAS
+18703B,Huawei Device
+18742E,Amazon Technologies
+1879FD,zte
+187A3B,Hewlett Packard Enterprise
+187EB9,Apple
+187F88,Ring
+188090,Cisco Systems
+18810E,Apple
+188331,Samsung Electronics
+1886AC,Nokia Danmark A/S
+1886C3,Nokia
+188740,Xiaomi Communications
+188796,HTC
+18895B,Samsung Electronics
+188B0E,Espressif
+188B45,Cisco Systems
+188B9D,Cisco Systems
+189088,eero
+1890D8,Sagemcom Broadband SAS
+189341,Intel Corporate
+1893D7,Texas Instruments
+1894A3,Wistron Service(Kunshan)
+189C5D,Cisco Systems
+189E2C,Huawei Device
+189EFC,Apple
+18A084,Apple
+18A6F7,TP-Link Technologies
+18A788,Shenzhen MEK Intellisys Pte
+18A905,Hewlett Packard
+18A99B,Dell
+18A9ED,eero
+18AA0F,Huawei Device
+18AB1D,Samsung Electronics
+18ACC2,TCL King Electrical Appliances(Huizhou)Co.
+18AF61,Apple
+18AF8F,Apple
+18B0A4,zte
+18B169,Sonicwall
+18B430,Nest Labs
+18B657,Huawei Technologies
+18B842,Apple
+18BB1C,Huawei Device
+18BB41,Huawei Device
+18BFB3,"Samsung Electronics,, Memory Division"
+18C007,Huawei Device
+18C086,Broadcom
+18C241,SonicWall
+18C300,Nokia
+18C58A,Huawei Technologies
+18CAA7,zte
+18CC18,Intel Corporate
+18CE94,Samsung Electronics
+18CF24,Huawei Technologies
+18CF5E,Liteon Technology
+18D0C5,Guangdong Oppo Mobile Telecommunications
+18D276,Huawei Technologies
+18D6C7,TP-Link Technologies
+18D6DD,Huawei Technologies
+18D717,Guangdong Oppo Mobile Telecommunications
+18D98F,Huawei Device
+18DBF2,Dell
+18DE50,Tuya Smart
+18DED7,Huawei Technologies
+18E1DE,Chengdu ChipIntelli Technology
+18E215,Nokia
+18E29F,vivo Mobile Communication
+18E2C2,Samsung Electronics
+18E671,Apple
+18E728,Cisco Systems
+18E777,vivo Mobile Communication
+18E7B0,Apple
+18E7F4,Apple
+18E829,Ubiquiti
+18E8EC,STMicrolectronics International NV
+18E91D,Huawei Technologies
+18EE69,Apple
+18EF63,Cisco Systems
+18F0E4,Xiaomi Communications
+18F145,NetComm Wireless Limited
+18F1D8,Apple
+18F22C,TP-Link Technologies
+18F46A,Hon Hai Precision Ind.
+18F643,Apple
+18F935,Cisco Systems
+18FAB7,Apple
+18FB7B,Dell
+18FE34,Espressif
+18FF0F,Intel Corporate
+1C0219,Guangdong Oppo Mobile Telecommunications
+1C0460,NXP Semiconductors Taiwan
+1C08C1,LG Innotek
+1C0B8B,Ubiquiti
+1C0D7D,Apple
+1C0EAF,Huawei Device
+1C0EC2,Apple
+1C112F,vivo Mobile Communication
+1C12B0,Amazon Technologies
+1C1386,Huawei Device
+1C13FA,Huawei Device
+1C151F,Huawei Technologies
+1C17D3,Cisco Systems
+1C1AC0,Apple
+1C1ADF,Microsoft
+1C1BB5,Intel Corporate
+1C1D67,Huawei Technologies
+1C1D86,Cisco Systems
+1C1DD3,Apple
+1C1FF1,Huawei Device
+1C20DB,Huawei Technologies
+1C232C,Samsung Electronics
+1C2704,zte
+1C28AF,Hewlett Packard Enterprise
+1C2A8B,Nokia
+1C2AB0,Beijing Xiaomi Electronics
+1C3003,Hewlett Packard Enterprise
+1C3283,Comtti Intelligent Technology(Shenzhen)
+1C32AC,Huawei Technologies
+1C36BB,Apple
+1C3947,Compal Information (Kunshan)
+1C3ADE,Samsung Electronics
+1C3BF3,TP-Link Technologies
+1C3C78,Apple
+1C3CD4,Huawei Technologies
+1C3D2F,Huawei Technologies
+1C3E84,Hon Hai Precision Ind.
+1C4024,Dell
+1C427D,Guangdong Oppo Mobile Telecommunications
+1C4363,Huawei Technologies
+1C4419,TP-Link Technologies
+1C4586,Nintendo
+1C4593,Texas Instruments
+1C472F,Huawei Device
+1C48CE,Guangdong Oppo Mobile Telecommunications
+1C4BD6,AzureWave Technology
+1C4D66,Amazon Technologies
+1C4D70,Intel Corporate
+1C53F9,Google
+1C56FE,"Motorola Mobility, a Lenovo Company"
+1C57DC,Apple
+1C599B,Huawei Technologies
+1C5A3E,Samsung Electronics
+1C5A6B,Philips Electronics Nederland BV
+1C5CF2,Apple
+1C5F2B,D-Link International
+1C61B4,TP-Link Systems
+1C61BF,Apple
+1C627E,Huawei Technologies
+1C62B8,Samsung Electronics
+1C6349,Texas Instruments
+1C64F0,"Motorola Mobility, a Lenovo Company"
+1C659D,Liteon Technology
+1C666D,Hon Hai Precision Ind.
+1C66AA,Samsung Electronics
+1C674A,zte
+1C6758,Huawei Technologies
+1C687E,Shenzhen Qihu Intelligent Technology Company Limited
+1C6920,Espressif
+1C6932,"Hisense Home Appliances Group, Qingdao Branch"
+1C6A1B,Ubiquiti
+1C6A76,Apple
+1C6A7A,Cisco Systems
+1C6E4C,Logistic Service & Engineering
+1C7022,Murata Manufacturing
+1C7055,Huawei Technologies
+1C7125,Apple
+1C721D,Dell
+1C73E2,Huawei Technologies
+1C740D,Zyxel Communications
+1C7508,Compal Information (Kunshan)
+1C76F2,Samsung Electronics
+1C7754,Apple
+1C77F6,Guangdong Oppo Mobile Telecommunications
+1C7A43,vivo Mobile Communication
+1C7ACF,vivo Mobile Communication
+1C7B21,Sony
+1C7B23,Qingdao Hisense Communications
+1C7EE5,D-Link International
+1C7F2C,Huawei Technologies
+1C8682,Apple
+1C869A,Samsung Electronics
+1C872C,ASUSTek Computer
+1C8BEF,Beijing Xiaomi Electronics
+1C8E2A,Apple
+1C8E5C,Huawei Technologies
+1C8F57,Espressif
+1C90FF,Tuya Smart
+1C9148,Apple
+1C9180,Apple
+1C93C4,Amazon Technologies
+1C98EC,Hewlett Packard Enterprise
+1C994C,Murata Manufacturing
+1C9957,Intel Corporate
+1C99DB,Huawei Technologies
+1C9C8C,Juniper Networks
+1C9DC2,Espressif
+1C9E46,Apple
+1CA0B8,Hon Hai Precision Industry
+1CA681,Huawei Technologies
+1CAA07,Cisco Systems
+1CABA7,Apple
+1CAECB,Huawei Technologies
+1CAF05,Samsung Electronics
+1CAF4A,Samsung Electronics
+1CAFF7,D-Link International
+1CB094,HTC
+1CB3C9,Apple
+1CB46C,Huawei Technologies
+1CB72C,ASUSTek Computer
+1CB796,Huawei Technologies
+1CBA8C,Texas Instruments
+1CBD0E,Amplified Engineering
+1CBDB9,D-Link International
+1CC10C,Intel Corporate
+1CC1DE,Hewlett Packard
+1CC3AB,Espressif
+1CC3EB,Guangdong Oppo Mobile Telecommunications
+1CC992,Honor Device
+1CCCD6,Xiaomi Communications
+1CCE51,AzureWave Technology
+1CCF82,Palo Alto Networks
+1CD107,Realme Chongqing Mobile Telecommunications
+1CD11A,Fortinet
+1CD1E0,Cisco Systems
+1CD3AF,LG Innotek
+1CDA27,vivo Mobile Communication
+1CDBD4,Espressif
+1CDDEA,Guangdong Oppo Mobile Telecommunications
+1CDEA7,Cisco Systems
+1CDF0F,Cisco Systems
+1CDF52,Texas Instruments
+1CE209,Apple
+1CE2CC,Texas Instruments
+1CE504,Huawei Technologies
+1CE57F,Samsung Electronics
+1CE61D,Samsung Electronics
+1CE62B,Apple
+1CE639,Huawei Technologies
+1CE6AD,Huawei Device
+1CE6C7,Cisco Systems
+1CE85D,Cisco Systems
+1CEA1B,Nokia
+1CEAAC,Beijing Xiaomi Mobile Software
+1CF29A,Google
+1CF42B,Huawei Device
+1CF64C,Apple
+1CF8D0,Samsung Electronics
+1CF9D5,Apple
+1CFA68,TP-Link Technologies
+1CFC17,Cisco Systems
+1CFC2A,Huawei Technologies
+1CFE2B,Amazon Technologies
+1CFFAD,Huawei Technologies
+2002AF,Murata Manufacturing
+20040F,Dell
+200484,Apple
+2004F3,Honor Device
+200889,zte
+2008ED,Huawei Technologies
+200B16,Texas Instruments
+200B74,AzureWave Technology
+200BC5,Cisco Systems
+200BC7,Huawei Technologies
+200BCF,Nintendo
+200CC8,Netgear
+200E0F,Panasonic Marketing Middle East & Africa FZE
+200E2B,Apple
+20108A,zte
+2010B1,Amazon Technologies
+2013E0,Samsung Electronics
+2014C4,Huawei Technologies
+201582,Apple
+2015DE,Samsung Electronics
+201642,Microsoft
+2016B9,Intel Corporate
+2016D8,Liteon Technology
+201742,LG Electronics
+201A06,Compal Information (Kunshan)
+201A94,Apple
+201BA5,Vizio
+201BC9,Juniper Networks
+201C3A,Nintendo
+201E1D,Huawei Technologies
+201E88,Intel Corporate
+201F3B,Google
+202051,zte
+2021A5,LG Electronics (Mobile Communications)
+202351,TP-Link Systems
+202564,Pegatron
+2025CC,Xiaomi Communications
+20283E,Huawei Technologies
+202BC1,Huawei Technologies
+202D07,Samsung Electronics
+202DF6,Apple
+20311C,vivo Mobile Communication
+20326C,Samsung Electronics
+2032C6,Apple
+203389,Google
+203462,Xiaomi Communications
+2034FB,Xiaomi Communications
+203543,Sagemcom Broadband SAS
+203626,TP-Link Systems
+2036D0,"Motorola Mobility, a Lenovo Company"
+203706,Cisco Systems
+2037A5,Apple
+2037BC,Kuipers Electronic Engineering BV
+203A07,Cisco Systems
+203A0C,eero
+203A43,Intel Corporate
+203AEB,zte
+203B34,Xiaomi Communications
+203B67,Samsung Electronics
+203B69,vivo Mobile Communication
+203CAE,Apple
+203DB2,Huawei Technologies
+203DBD,LG Innotek
+204181,Esyse GmbH Embedded Systems Engineering
+2043A8,Espressif
+20463A,Apple
+204747,Dell
+2047B5,Sagemcom Broadband SAS
+2047DA,Xiaomi Communications
+204C03,Hewlett Packard Enterprise
+204C9E,Cisco Systems
+204E71,Juniper Networks
+204E7F,Netgear
+204EF6,AzureWave Technology
+205383,Huawei Technologies
+20538D,Hon Hai Precision Industry
+205476,Sony
+2054FA,Huawei Technologies
+205531,Samsung Electronics
+205A1D,zte
+205D47,vivo Mobile Communication
+205E64,Huawei Device
+205E97,Nokia
+205EF7,Samsung Electronics
+206274,Microsoft
+206432,Samsung Electro Mechanics
+2064CB,Guangdong Oppo Mobile Telecommunications
+20658E,Huawei Technologies
+20677C,Hewlett Packard Enterprise
+20689D,Liteon Technology
+206980,Apple
+206A8A,Wistron Infocomm (Zhongshan)
+206BD5,vivo Mobile Communication
+206BE7,TP-Link Technologies
+206BF4,Huawei Device
+206E9C,Samsung Electronics
+206EF1,Espressif
+2072A9,Beijing Xiaomi Electronics
+207454,vivo Mobile Communication
+20768F,Apple
+207693,Lenovo (Beijing) Limited.
+207852,Nokia Solutions and Networks GmbH & KG
+2078CD,Apple
+2078F0,Apple
+207918,Intel Corporate
+207C8F,Quanta Microsystems
+207D74,Apple
+20826A,Guangdong Oppo Mobile Telecommunications
+2082C0,Xiaomi Communications
+2087EC,Huawei Technologies
+208810,Dell
+208984,Compal Information (Kunshan)
+208986,zte
+208BD1,NXP Semiconductor (Tianjin)
+208C86,Huawei Technologies
+209148,Texas Instruments
+2091DF,Apple
+209339,Juniper Networks
+209952,Xiaomi Communications
+209A7D,Sagemcom Broadband SAS
+209BA9,Espressif
+209BCD,Apple
+209BDD,Huawei Technologies
+209CB4,Hewlett Packard Enterprise
+20A171,Amazon Technologies
+20A200,Huawei Technologies
+20A2E4,Apple
+20A5CB,Apple
+20A60C,Xiaomi Communications
+20A680,Huawei Technologies
+20A6CD,Hewlett Packard Enterprise
+20A766,Huawei Technologies
+20A8BF,Huawei Technologies
+20A99B,Microsoft
+20AA4B,Cisco-Linksys
+20AB37,Apple
+20AB48,Huawei Technologies
+20B780,Toshiba Visual Solutions
+20B82B,Sagemcom Broadband SAS
+20B868,"Motorola Mobility, a Lenovo Company"
+20BBC0,Cisco Systems
+20BD1D,Intel Corporate
+20BEB4,Hisense broadband multimedia technology
+20BEB8,Amazon Technologies
+20BECD,eero
+20C19B,Intel Corporate
+20C2B0,Huawei Technologies
+20C38F,Texas Instruments
+20C6EB,Panasonic AVC Networks Company
+20C9D0,Apple
+20CC27,Cisco Systems
+20CD39,Texas Instruments
+20CD6E,Realme Chongqing Mobile Telecommunications
+20CF30,ASUSTek Computer
+20CFAE,Cisco Systems
+20D390,Samsung Electronics
+20D5BF,Samsung Electronics
+20D607,Nokia
+20D778,Texas Instruments
+20D80B,Juniper Networks
+20DA22,Huawei Technologies
+20DBAB,Samsung Electronics
+20DBEA,Cisco Systems
+20DCE6,TP-Link Technologies
+20DCFD,Huawei Device
+20DE1E,Nokia
+20DF73,Huawei Technologies
+20DFB9,Google
+20E09C,Nokia
+20E15D,TP-Link Systems
+20E2A8,Apple
+20E46F,vivo Mobile Communication
+20E52A,Netgear
+20E59B,Panasonic Automotive Systems
+20E6DF,eero
+20E7C8,Espressif
+20E874,Apple
+20E882,zte
+20ED47,Juniper Networks
+20EE28,Apple
+20EFBD,Roku
+20F094,Google
+20F120,Cisco Systems
+20F17C,Huawei Technologies
+20F1B2,Tuya Smart
+20F307,zte
+20F3A3,Huawei Technologies
+20F44F,Nokia
+20F478,Xiaomi Communications
+20F4D4,Apple
+20F77C,vivo Mobile Communication
+20FA85,Apple
+20FE00,Amazon Technologies
+2400BA,Huawei Technologies
+24016F,Huawei Device
+2401C7,Cisco Systems
+240588,Google
+2406AA,Guangdong Oppo Mobile Telecommunications
+240935,Samsung Electronics
+240995,Huawei Technologies
+240A3F,Samsung Electronics
+240A64,AzureWave Technology
+240AC4,Espressif
+240B0A,Palo Alto Networks
+241145,Xiaomi Communications
+241153,Samsung Electronics
+241551,Huawei Device
+24161B,Cisco Systems
+24166D,Huawei Technologies
+24169D,Cisco Systems
+24181D,Samsung Electro-mechanics(Thailand)
+241AE6,Huawei Device
+241B7A,Apple
+241EEB,Apple
+241FA0,Huawei Technologies
+2420C7,Sagemcom Broadband SAS
+242124,Nokia
+2421AB,Sony
+242361,vivo Mobile Communication
+24240E,Apple
+2424B7,Samsung Electronics
+242642,Sharp
+2426D6,Huawei Technologies
+2427E5,Huawei Device
+242934,Google
+2429B0,Huawei Technologies
+242A04,Cisco Systems
+242AEA,Apple
+242BD6,Ring
+242D6C,eero
+242E02,Huawei Technologies
+242FD0,TP-Link Systems
+242FFA,Toshiba Global Commerce Solutions
+2430F8,Huawei Device
+243154,Huawei Technologies
+243184,Sharp
+2436DA,Cisco Systems
+24374C,Cisco Spvtg
+243FAA,Huawei Device
+24418C,Intel Corporate
+244427,Huawei Technologies
+24456B,Huawei Device
+2446C8,"Motorola Mobility, a Lenovo Company"
+2446E4,Huawei Technologies
+244885,Huawei Device
+244B03,Samsung Electronics
+244B81,Samsung Electronics
+244BF1,Huawei Technologies
+244BFE,ASUSTek Computer
+244C07,Huawei Technologies
+244CAB,Espressif
+244CE3,Amazon Technologies
+2453ED,Dell
+24559A,Apple
+24586E,zte
+24587C,Espressif
+245A4C,Ubiquiti
+245A5F,TP-Link Technologies
+245AB5,Samsung Electronics
+245BA7,Apple
+245BF0,Liteon
+245CC5,Huawei Device
+245D92,Juniper Networks
+245E48,Apple
+245EBE,Qnap Systems
+245F9F,Huawei Device
+246078,Huawei Technologies
+2460B3,Samsung Electronics
+2462AB,Espressif
+2462C6,Huawei Device
+2462CE,Hewlett Packard Enterprise
+246477,Beijing Xiaomi Mobile Software
+24649F,Huawei Device
+2468B0,Samsung Electronics
+246968,TP-Link Technologies
+2469A5,Huawei Technologies
+246C60,Huawei Device
+246C84,Cisco Systems
+246C8A,Yukai Engineering
+246D10,Apple
+246E96,Dell
+246F28,Espressif
+246F8C,Huawei Device
+247121,Cisco Systems
+247152,Dell
+247189,Texas Instruments
+24753A,Guangdong Oppo Mobile Telecommunications
+2475B3,Guangdong Oppo Mobile Telecommunications
+2475FC,zte
+247625,Texas Instruments
+247645,Huawei Device
+24767D,Cisco Spvtg
+247703,Intel Corporate
+247823,Panasonic Entertainment & Communication
+2478EF,Nokia
+2479F3,Guangdong Oppo Mobile Telecommunications
+247D4D,Texas Instruments
+247E12,Cisco Systems
+247E51,zte
+247F20,Sagemcom Broadband SAS
+247F3C,Huawei Technologies
+24813B,Cisco Systems
+2481C7,Huawei Device
+2482CA,vivo Mobile Communication
+2491BB,Huawei Technologies
+24920E,Samsung Electronics
+24952F,Google
+249745,Huawei Technologies
+2497ED,Techvision Intelligent Technology Limited
+249EAB,Huawei Technologies
+249F89,Texas Instruments
+24A074,Apple
+24A160,Espressif
+24A2E1,Apple
+24A43C,Ubiquiti
+24A452,Samsung Electronics
+24A487,Huawei Device
+24A52C,Huawei Technologies
+24A65E,zte
+24A799,Huawei Device
+24A87D,Panasonic Automotive Systems Asia Pacific(Thailand)Co.
+24AB81,Apple
+24AECC,Honor Device
+24B2B9,Liteon Technology
+24B2DE,Espressif
+24B339,Apple
+24B5B9,"Motorola Mobility, a Lenovo Company"
+24B657,Cisco Systems
+24B6FD,Dell
+24BCF8,Huawei Technologies
+24BE05,Hewlett Packard
+24C013,zte
+24C42F,Philips Lifeline
+24C44A,zte
+24C613,Samsung Electronics
+24C696,Samsung Electronics
+24CD8D,Murata Manufacturing
+24CE33,Amazon Technologies
+24CF24,Beijing Xiaomi Mobile Software
+24D0DF,Apple
+24D337,Xiaomi Communications
+24D3F2,zte
+24D53B,"Motorola Mobility, a Lenovo Company"
+24D5E4,Cisco Systems
+24D79C,Cisco Systems
+24D7EB,Espressif
+24DA33,Huawei Technologies
+24DA9B,"Motorola Mobility, a Lenovo Company"
+24DB94,Juniper Networks
+24DBAC,Huawei Technologies
+24DBED,Samsung Electronics
+24DCC3,Espressif
+24DE8A,Nokia Solutions and Networks GmbH & KG
+24DEC6,Hewlett Packard Enterprise
+24DEEB,Huawei Technologies
+24DF6A,Huawei Technologies
+24E271,Qingdao Hisense Communications
+24E29D,Huawei Device
+24E314,Apple
+24E50F,Google
+24E5AA,Philips Oral Healthcare
+24E853,LG Innotek
+24E9B3,Cisco Systems
+24E9CA,Huawei Device
+24EB16,Intel Corporate
+24EBED,Huawei Technologies
+24EC4A,Espressif
+24EE5D,Vizio
+24EE9A,Intel Corporate
+24F094,Apple
+24F0D3,Samsung Electronics
+24F27F,Hewlett Packard Enterprise
+24F3E3,eero
+24F40A,Samsung Electronics
+24F5A2,Belkin International
+24F5AA,Samsung Electronics
+24F603,Huawei Technologies
+24F677,Apple
+24F68D,Nokia
+24FB65,Huawei Technologies
+24FC4E,Juniper Networks
+24FCE5,Samsung Electronics
+24FD0D,Intelbras
+24FD52,Liteon Technology
+2800AF,Dell
+28011C,zte
+28022E,Apple
+280244,Apple
+2802D8,Samsung Electronics
+2805A5,Espressif
+280708,Samsung Electronics
+280B5C,Apple
+280C50,Intel Corporate
+280DFC,Sony Interactive Entertainment
+280FEB,LG Innotek
+28107B,D-Link International
+2811A5,Bose
+2811A8,Intel Corporate
+2811EC,Huawei Technologies
+281293,Honor Device
+2812D0,"Motorola Mobility, a Lenovo Company"
+28167F,Xiaomi Communications
+2816A8,Microsoft
+2816AD,Intel Corporate
+281709,Huawei Technologies
+281878,Microsoft
+281DFB,Huawei Technologies
+28221E,Huawei Technologies
+2824C9,Amazon Technologies
+28255F,Humax Networks
+2827BF,Samsung Electronics
+28285D,Zyxel Communications
+282B96,Huawei Device
+282CB2,TP-Link Technologies
+282CC4,Huawei Technologies
+282D7F,Apple
+283152,Huawei Technologies
+283166,vivo Mobile Communication
+2831F8,Huawei Technologies
+2832C5,Humax
+283334,Huawei Device
+2834A2,Cisco Systems
+2834FF,Apple
+28353A,Huawei Technologies
+2836F0,Huawei Device
+28372F,Espressif
+283737,Apple
+28395E,Samsung Electronics
+283B82,D-Link International
+283C90,Texas Instruments
+283CE4,Huawei Technologies
+283DC2,Samsung Electronics
+283F69,Sony
+2840DD,Sony Interactive Entertainment
+2841C6,Huawei Technologies
+2841EC,Huawei Technologies
+2844F4,Honor Device
+2845AC,Huawei Device
+2847AA,Nokia
+2848E7,Huawei Device
+2849E9,Apple
+284B54,Apple
+284D7D,zte
+284E44,Huawei Technologies
+285261,Cisco Systems
+2852F9,Zhongxin Intelligent Times (Shenzhen)
+28534E,Huawei Technologies
+2853E0,Sintela
+285471,Huawei Device
+28562F,Espressif
+28565A,Hon Hai Precision Ind.
+28575D,Apple
+285923,Xiaomi Communications
+285AEB,Apple
+285FDB,Huawei Technologies
+2864B0,Huawei Device
+2864EF,Shenzhen Fsan Intelligent Technology
+2866E3,AzureWave Technology
+2868D2,Huawei Technologies
+286AB8,Apple
+286ABA,Apple
+286B35,Intel Corporate
+286B5C,Cisco Systems
+286C07,"Xiaomi Electronics,CO."
+286ED4,Huawei Technologies
+286F7F,Cisco Systems
+286FB9,Nokia Shanghai Bell
+28704E,Ubiquiti
+2873F6,Amazon Technologies
+2874F5,Nokia Solutions and Networks GmbH & KG
+287777,zte
+2877F1,Apple
+287AB4,Huawei Technologies
+287B09,zte
+287FCF,Intel Corporate
+288023,Hewlett Packard
+288088,Netgear
+28808A,Huawei Technologies
+288335,Samsung Electronics
+2883C9,Apple
+288485,Espressif
+2884FA,Sharp
+288761,LG Innotek
+2887BA,TP-Link Systems
+288A1C,Juniper Networks
+288CB8,zte
+288EEC,Apple
+288FF6,Apple
+289200,Intel Corporate
+28924A,Hewlett Packard
+2893FE,Cisco Systems
+289401,Netgear
+28940F,Cisco Systems
+289529,Intel Corporate
+2896B0,Huawei Technologies
+28987B,Samsung Electronics
+289E1E,Texas Instruments
+289E97,Huawei Technologies
+289EFC,Sagemcom Broadband SAS
+289F04,Samsung Electronics
+28A02B,Apple
+28A06B,Intel Corporate
+28A24B,Juniper Networks
+28A44A,Intel Corporate
+28A53F,vivo Mobile Communication
+28A6DB,Huawei Technologies
+28AC9E,Cisco Systems
+28AF21,zte
+28AF42,Samsung Electronics
+28AFFD,Cisco Systems
+28B0CC,Xenya d.o.o.
+28B20B,NXP USA
+28B2BD,Intel Corporate
+28B448,Huawei Technologies
+28B591,Cisco Systems
+28B5E8,Texas Instruments
+28B67C,Keboda Intelligent Technology
+28B829,Juniper Networks
+28BAB5,Samsung Electronics
+28BD89,Google
+28BE43,vivo Mobile Communication
+28C0DA,Juniper Networks
+28C13C,Hon Hai Precision Industry
+28C1A0,Apple
+28C21F,Samsung Electro-mechanics(Thailand)
+28C2DD,AzureWave Technology
+28C538,Apple
+28C5D2,Intel Corporate
+28C63F,Intel Corporate
+28C68E,Netgear
+28C709,Apple
+28C7CE,Cisco Systems
+28C825,DellKing Industrial
+28C87C,zte
+28CC01,Samsung Electronics
+28CDC1,Raspberry Pi Trading
+28CE15,Shenzhen Xinwei Intelligent
+28CF51,Nintendo
+28CFDA,Apple
+28CFE9,Apple
+28D043,AzureWave Technology
+28D0EA,Intel Corporate
+28D127,Beijing Xiaomi Mobile Software
+28D1AF,Nokia
+28D3EA,Huawei Device
+28D5B1,Apple
+28D6EC,Huawei Technologies
+28DB02,zte
+28DCC3,Huawei Technologies
+28DE1C,Samsung Electronics
+28DE65,Hewlett Packard Enterprise
+28DEA8,zte
+28DEE5,Huawei Technologies
+28DFEB,Intel Corporate
+28E02C,Apple
+28E14C,Apple
+28E31F,Xiaomi Communications
+28E347,Liteon Technology
+28E34E,Huawei Technologies
+28E5B0,Huawei Technologies
+28E6A9,Samsung Electronics
+28E7CF,Apple
+28EA0B,Microsoft
+28EA2D,Apple
+28EC22,eero
+28EC95,Apple
+28EC9A,Texas Instruments
+28ED6A,Apple
+28EE52,TP-Link Technologies
+28EF01,Amazon Technologies
+28F033,Apple
+28F076,Apple
+28F10E,Dell
+28F532,ADD-Engineering BV
+28FAA0,vivo Mobile Communication
+28FBAE,Huawei Technologies
+28FC51,The Electric Controller and Manufacturing
+28FF3C,Apple
+28FF3E,zte
+28FF5F,HG Genuine Intelligent Terminal (Xiaogan)
+28FFB2,Toshiba
+2C01B5,Cisco Systems
+2C0786,Huawei Device
+2C088C,Humax
+2C08B4,Huawei Device
+2C094D,Raptor Engineering
+2C0B97,Xiaomi Communications
+2C0BAB,Huawei Technologies
+2C0BE9,Cisco Systems
+2C0D27,Huawei Device
+2C0DA7,Intel Corporate
+2C0DCF,Xiaomi Communications
+2C0E3D,Samsung Electro-mechanics(Thailand)
+2C10C1,Nintendo
+2C15BF,Samsung Electronics
+2C15D9,Huawei Technologies
+2C1809,Apple
+2C195C,Beijing Xiaomi Mobile Software
+2C1A01,Huawei Technologies
+2C1A05,Cisco Systems
+2C1CF7,Apple
+2C1F23,Apple
+2C200B,Apple
+2C2080,Huawei Device
+2C2131,Juniper Networks
+2C2172,Juniper Networks
+2C233A,Hewlett Packard
+2C26C5,zte
+2C2768,Huawei Technologies
+2C27D7,Hewlett Packard
+2C2997,Microsoft
+2C2BDB,eero
+2C2BF9,LG Innotek
+2C2FF4,eero
+2C301A,Technicolor CH USA for Telus
+2C3033,Netgear
+2C3124,Cisco Systems
+2C326A,Apple
+2C3311,Cisco Systems
+2C3358,Intel Corporate
+2C3361,Apple
+2C337A,Hon Hai Precision Ind.
+2C36F2,Huawei Technologies
+2C36F8,Cisco Systems
+2C37C5,Qingdao Haier Intelligent Home Appliance Technology
+2C3996,Sagemcom Broadband SAS
+2C3A91,Huawei Device
+2C3AB1,Huawei Device
+2C3AE8,Espressif
+2C3B70,AzureWave Technology
+2C3ECF,Cisco Systems
+2C3F0B,Cisco Meraki
+2C3F38,Cisco Systems
+2C4053,Samsung Electronics
+2C4138,Hewlett Packard
+2C41A1,Bose
+2C4401,Samsung Electronics
+2C44FD,Hewlett Packard
+2C4881,vivo Mobile Communication
+2C4C15,Juniper Networks
+2C4CC6,Murata Manufacturing
+2C4D54,ASUSTek Computer
+2C4E7D,Chunghua Intelligent Network Equipment
+2C4F52,Cisco Systems
+2C52AF,Huawei Technologies
+2C542D,Cisco Systems
+2C5491,Microsoft
+2C54CF,LG Electronics (Mobile Communications)
+2C55D3,Huawei Technologies
+2C56DC,ASUSTek Computer
+2C5741,Cisco Systems
+2C57CE,Apple
+2C58E8,Huawei Technologies
+2C598A,LG Electronics (Mobile Communications)
+2C59E5,Hewlett Packard
+2C5A05,Nokia
+2C5A0F,Cisco Systems
+2C5BB8,Guangdong Oppo Mobile Telecommunications
+2C5D34,Guangdong Oppo Mobile Telecommunications
+2C600C,Quanta Computer
+2C61F6,Apple
+2C625A,Finest Security Systems
+2C63A1,Huawei Device
+2C641F,Vizio
+2C658D,Cisco Systems
+2C693E,Huawei Technologies
+2C6B7D,Texas Instruments
+2C6BF5,Juniper Networks
+2C6DC1,Intel Corporate
+2C6E85,Intel Corporate
+2C6F37,Nokia
+2C6FC9,Hon Hai Precision Ind.
+2C704F,zte
+2C71FF,Amazon Technologies
+2C73A0,Cisco Systems
+2C7600,Apple
+2C768A,Hewlett Packard
+2C780E,Huawei Device
+2C79BE,TP-Link Technologies
+2C79D7,Sagemcom Broadband SAS
+2C7BA0,Intel Corporate
+2C7CF2,Apple
+2C8158,Hon Hai Precision Ind.
+2C81BF,Apple
+2C8217,Apple
+2C86D2,Cisco Systems
+2C8A72,HTC
+2C8DB1,Intel Corporate
+2C9452,Huawei Technologies
+2C9520,Apple
+2C957F,zte
+2C97B1,Huawei Technologies
+2C97ED,Sony Imaging Products & Solutions
+2C9975,Samsung Electronics
+2C9D1E,Huawei Technologies
+2C9D65,vivo Mobile Communication
+2C9E00,Sony Interactive Entertainment
+2C9EFC,Canon
+2CA042,Huawei Device
+2CA774,Texas Instruments
+2CA797,Huawei Technologies
+2CA79E,Huawei Technologies
+2CA7EF,OnePlus Technology (Shenzhen)
+2CA9F0,Guangdong Oppo Mobile Telecommunications
+2CAA8E,Wyze Labs
+2CAB00,Huawei Technologies
+2CAB33,Texas Instruments
+2CABA4,Cisco Spvtg
+2CABEB,Cisco Systems
+2CAE2B,Samsung Electronics
+2CB05D,Netgear
+2CB0FD,Shenzhen MiaoMing  Intelligent Technology
+2CB301,Honor Device
+2CB43A,Apple
+2CB68F,Huawei Technologies
+2CB6C2,zte
+2CB7A1,Huawei Device
+2CB8ED,SonicWall
+2CBABA,Samsung Electronics
+2CBC87,Apple
+2CBCBB,Espressif
+2CBE08,Apple
+2CC1F4,Nokia Solutions and Networks India Private Limited
+2CC253,Apple
+2CC546,Huawei Device
+2CC8F5,Huawei Device
+2CCA16,Apple
+2CCC15,Nokia
+2CCC44,Sony Interactive Entertainment
+2CCF58,Huawei Technologies
+2CCF67,Raspberry Pi (Trading)
+2CD02D,Cisco Systems
+2CD05A,Liteon Technology
+2CD066,Xiaomi Communications
+2CD1C6,Murata Manufacturing
+2CD2E7,Nokia
+2CD3AD,Texas Instruments
+2CD444,Fujitsu Limited
+2CDA46,Samsung Electronics
+2CDB07,Intel Corporate
+2CDCD7,AzureWave Technology
+2CDF68,Apple
+2CE032,TCL King Electrical Appliances(Huizhou)Co.
+2CE2D9,Huawei Device
+2CE38E,Cisco Systems
+2CE412,Sagemcom Broadband SAS
+2CEA7F,Dell
+2CEADA,ICC Intelligent Platforms GmbH
+2CEAFC,Intel Corporate
+2CECA6,Huawei Technologies
+2CED89,Huawei Technologies
+2CEDB0,Huawei Technologies
+2CF0A2,Apple
+2CF0EE,Apple
+2CF1BB,zte
+2CF295,Huawei Device
+2CF2A5,Sagemcom Broadband SAS
+2CF432,Espressif
+2CF814,Cisco Systems
+2CF89B,Cisco Systems
+2CFB0F,Sagemcom Broadband SAS
+2CFC8B,Guangdong Oppo Mobile Telecommunications
+2CFDA1,ASUSTek Computer
+2CFDAB,Motorola (Wuhan) Mobility Technologies Communication
+2CFE4F,Xiaomi Communications
+2CFE8B,Microchip Technologies
+2CFEE2,Qingdao Hisense Communications
+2CFFEE,vivo Mobile Communication
+3000FC,Nokia
+3001AF,Cisco Systems
+300505,Intel Corporate
+30055C,Brother industries
+30074D,Samsung Electro-mechanics(Thailand)
+3009C0,"Motorola Mobility, a Lenovo Company"
+300C23,zte
+300D43,Microsoft Mobile Oy
+300E43,Apple
+300EB8,LG Electronics
+300ED5,Hon Hai Precision Ind.
+3010B3,Liteon Technology
+3010E4,Apple
+30169D,Mercusys Technologies
+3017C8,Sony
+301966,Samsung Electronics
+301984,Huawei Technologies
+301ABA,Guangdong Oppo Mobile Telecommunications
+301F48,zte
+302303,Belkin International
+302364,Nokia Shanghai Bell
+302432,Intel Corporate
+302478,Sagemcom Broadband SAS
+30292B,eero
+30294B,Huawei Technologies
+3030D0,Texas Instruments
+3030F9,Espressif
+303235,Qingdao Intelligent&Precise Electronics
+303422,eero
+3034DB,LG Innotek
+3035AD,Apple
+3035C5,Huawei Device
+3037A6,Cisco Systems
+3037B3,Huawei Technologies
+303855,Nokia
+303926,Sony
+303A4A,eero
+303A64,Intel Corporate
+303B49,Cisco Meraki
+303B7C,Apple
+303EA7,Intel Corporate
+303FBB,Hewlett Packard Enterprise
+304074,zte
+3041DB,vivo Mobile Communication
+304240,zte
+304511,Texas Instruments
+304596,Huawei Technologies
+30469A,Netgear
+30487D,Tuya Smart
+30499E,Huawei Technologies
+304B07,"Motorola Mobility, a Lenovo Company"
+304C7E,Panasonic Electric Works Automation Controls Techno
+304D1F,Amazon Technologies
+304E1B,Huawei Device
+304F00,Guangdong Oppo Mobile Telecommunications
+3050CE,Xiaomi Communications
+3052CB,Liteon Technology
+305684,Shenzhen Yunji Intelligent Technology
+305714,Apple
+30578E,eero
+3058EB,zte
+3059B7,Microsoft
+305A3A,ASUSTek Computer
+3061A2,Huawei Technologies
+30636B,Apple
+3063EA,Juniper Networks
+3065EC,Wistron (ChongQing)
+3066D0,Huawei Device
+3067A1,Sagemcom Broadband SAS
+306893,TP-Link Systems
+306A85,Samsung Electronics
+306DF9,Guangdong Oppo Mobile Telecommunications
+307467,Samsung Electronics
+307496,Huawei Technologies
+307512,Sony
+30766F,LG Electronics (Mobile Communications)
+3076F5,Espressif
+307A05,Huawei Technologies
+307AD2,Apple
+307C4A,Huawei Device
+307C5E,Juniper Networks
+307F10,Guangdong Oppo Mobile Telecommunications
+308216,Apple
+308398,Espressif
+3083D2,"Motorola Mobility, a Lenovo Company"
+308454,Guangdong Oppo Mobile Telecommunications
+3085A9,ASUSTek Computer
+308730,Huawei Technologies
+30894A,Intel Corporate
+3089A6,Huawei Technologies
+308AF7,Huawei Device
+308BB2,Cisco Systems
+308D99,Hewlett Packard
+308DD4,Huawei Technologies
+308ECF,Huawei Technologies
+309048,Apple
+3090AB,Apple
+3093BC,Sagemcom Broadband SAS
+309435,vivo Mobile Communication
+309610,Huawei Device
+30963B,Huawei Device
+3096FB,Samsung Electronics
+309935,zte
+309E62,Huawei Technologies
+30A033,Apple
+30A1FA,Huawei Technologies
+30A2C2,Huawei Device
+30A30F,Huawei Technologies
+30A8DB,Sony
+30A998,Huawei Device
+30A9DE,LG Innotek
+30AAE4,Huawei Device
+30AB6A,Samsung Electro-mechanics(Thailand)
+30ACED,Packet Clearing House
+30AEA4,Espressif
+30AF7E,Texas Instruments
+30AFCE,vivo Mobile Communication
+30B49E,TP-Link Technologies
+30B4B8,LG Electronics
+30B5C2,TP-Link Technologies
+30B64F,Juniper Networks
+30B930,zte
+30BB7D,OnePlus Technology (Shenzhen)
+30BD13,Zyxel Communications
+30C0AE,Apple
+30C50F,Huawei Technologies
+30C599,ASUSTek Computer
+30C6AB,zte
+30C6F7,Espressif
+30C7AE,Samsung Electronics
+30C922,Espressif
+30C9CC,Samsung Electronics
+30CBF8,Samsung Electronics
+30CC21,zte
+30CDA7,Samsung Electronics
+30D042,Dell
+30D16B,Liteon Technology
+30D17E,Huawei Technologies
+30D386,zte
+30D4E2,Huawei Technologies
+30D53E,Apple
+30D587,Samsung Electronics
+30D6C9,Samsung Electronics
+30D7A1,Apple
+30D875,Apple
+30D9D9,Apple
+30DCE7,zte
+30DE4B,TP-Link Systems
+30E044,Google
+30E04F,Apple
+30E171,Hewlett Packard
+30E1F1,Intelbras
+30E283,Texas Instruments
+30E37A,Intel Corporate
+30E396,Huawei Device
+30E3A4,Intel Corporate
+30E4D8,Huawei Device
+30E4DB,Cisco Systems
+30E7BC,Guangdong Oppo Mobile Telecommunications
+30E98E,Huawei Technologies
+30EB15,Huawei Device
+30EDA0,Espressif
+30F31D,zte
+30F335,Huawei Technologies
+30F600,Sagemcom Broadband SAS
+30F65D,Hewlett Packard Enterprise
+30F6EF,Intel Corporate
+30F70D,Cisco Systems
+30F772,Hon Hai Precision Ind.
+30F7C5,Apple
+30F9ED,Sony
+30FBB8,Huawei Technologies
+30FC68,TP-Link Technologies
+30FCEB,LG Electronics (Mobile Communications)
+30FD38,Google
+30FD65,Huawei Technologies
+30FE31,Nokia
+30FE6C,Apple
+30FEFA,Cisco Systems
+30FFFD,Huawei Technologies
+3400A3,Huawei Technologies
+340286,Intel Corporate
+34029C,D-Link
+3403DE,Texas Instruments
+340557,vivo Mobile Communication
+340804,D-Link
+3408BC,Apple
+3408E1,Texas Instruments
+340A33,D-Link International
+340A98,Huawei Technologies
+340AFF,Qingdao Hisense Communications
+340E22,Apple
+34105D,Texas Instruments
+3410BE,Apple
+341298,Apple
+3412F9,Huawei Technologies
+3413E8,Intel Corporate
+34145F,Samsung Electronics
+3414B5,Texas Instruments
+341513,Texas Instruments
+34159E,Apple
+3417EB,Dell
+341B2D,Cisco Systems
+341CF0,Xiaomi Communications
+341E6B,Huawei Technologies
+342387,Hon Hai Precision Ind.
+3423BA,Samsung Electro-mechanics(Thailand)
+34243E,zte
+3425BE,Amazon Technologies
+342840,Apple
+342865,Juniper Networks
+342912,Huawei Technologies
+342AF1,Texas Instruments
+342B6E,Apple
+342B70,Arris
+342CC4,Compal Broadband Networks
+342D0D,Samsung Electronics
+342EB6,Huawei Technologies
+342EB7,Intel Corporate
+342FBD,Nintendo
+343111,Samsung Electronics
+34317F,Panasonic Appliances Company
+34318F,Apple
+3432E6,Panasonic Industrial Devices Europe GmbH
+34363B,Apple
+343654,zte
+343759,zte
+3438B7,Humax
+343916,Google
+343A20,Hewlett Packard Enterprise
+343C30,NXP Semiconductor (Tianjin)
+343DA9,Huawei Technologies
+343EA4,Ring
+34415D,Intel Corporate
+344262,Apple
+34466F,HiTEM Engineering
+3446EC,Huawei Device
+34479A,Guangdong Oppo Mobile Telecommunications
+3447D4,Chengdu Quanjing Intelligent Technology
+3448ED,Dell
+34495B,Sagemcom Broadband SAS
+344A1B,zte
+344A86,Honor Device
+344B50,zte
+344DEA,zte
+344DF7,LG Electronics (Mobile Communications)
+345180,TCL King Electrical Appliances (Huizhou)
+345184,Huawei Device
+3451C9,Apple
+3453D2,Sagemcom Broadband SAS
+3456FE,Cisco Meraki
+345840,Huawei Technologies
+34588A,Cisco Systems
+345A06,Sharp
+345ABA,tcloud intelligence
+345D9E,Sagemcom Broadband SAS
+345DA8,Cisco Systems
+345E08,Roku
+345F45,Espressif
+3460F9,TP-Link Systems
+346288,Cisco Systems
+3464A9,Hewlett Packard
+346679,Huawei Technologies
+346691,Apple
+346895,Hon Hai Precision Ind.
+3468B5,Texas Instruments
+346987,zte
+346AC2,Huawei Technologies
+346B46,Sagemcom Broadband SAS
+346BD3,Huawei Technologies
+346E68,Huawei Technologies
+346F24,AzureWave Technology
+346F3F,Hon Hai Precision Industry
+346F90,Cisco Systems
+347069,Cisco Systems
+347146,Huawei Device
+34732D,Cisco Systems
+34735A,Dell
+347839,zte
+347916,Huawei Technologies
+347C25,Apple
+347DF6,Intel Corporate
+347E00,Huawei Device
+347E39,Nokia Danmark A/S
+347E5C,Sonos
+3480B3,Xiaomi Communications
+3482C5,Samsung Electronics
+3483D5,Huawei Technologies
+3484E4,Texas Instruments
+348518,Espressif
+34865D,Espressif
+3486DA,Honor Device
+348818,Cisco Systems
+34885D,Logitech Far East
+348A12,Hewlett Packard Enterprise
+348A7B,Samsung Electronics
+348AAE,Sagemcom Broadband SAS
+348C5E,Apple
+3490EA,Murata Manufacturing
+34936F,Juniper Networks
+349454,Espressif
+349671,Huawei Technologies
+349672,TP-Link Technologies
+349677,zte
+3497F6,ASUSTek Computer
+34987A,Espressif
+3498B5,Netgear
+34996F,VPI Engineering
+349971,Quanta Storage
+349F7B,Canon
+34A137,Huawei Technologies
+34A2A2,Huawei Technologies
+34A395,Apple
+34A84E,Cisco Systems
+34A8EB,Apple
+34AA8B,Samsung Electronics
+34AA99,Nokia
+34AB37,Apple
+34AB95,Espressif
+34AF2C,Nintendo
+34AFB3,Amazon Technologies
+34B1EB,Apple
+34B1F7,Texas Instruments
+34B20A,Huawei Device
+34B354,Huawei Technologies
+34B472,Espressif
+34B7DA,Espressif
+34B883,Cisco Systems
+34B98D,Xiaomi Communications
+34BB26,"Motorola Mobility, a Lenovo Company"
+34BC5E,eero
+34BDC8,Cisco Systems
+34BDFA,Cisco Spvtg
+34BE00,Samsung Electronics
+34C059,Apple
+34C3AC,Samsung Electronics
+34C3FD,Cisco Systems
+34C459,Texas Instruments
+34C515,Hewlett Packard Enterprise
+34C7E9,Google
+34C803,Nokia
+34C93D,Intel Corporate
+34CA81,New H3C Intelligence Terminal
+34CC28,"Nexpring,"
+34CDB0,Espressif
+34CDBE,Huawei Technologies
+34CE00,"Xiaomi Electronics,CO."
+34CE69,Nokia Solutions and Networks GmbH & KG
+34CFF6,Intel Corporate
+34D270,Amazon Technologies
+34D693,Huawei Device
+34D868,Broadcom Limited
+34DAA1,Apple
+34DAB7,zte
+34DB9C,Sagemcom Broadband SAS
+34DBFD,Cisco Systems
+34DE1A,Intel Corporate
+34DE34,zte
+34E0CF,zte
+34E12D,Intel Corporate
+34E1D7,NXP Semiconductors Taiwan
+34E2FD,Apple
+34E3FB,Samsung Electronics
+34E5EC,Palo Alto Networks
+34E6AD,Intel Corporate
+34E6D7,Dell
+34E6E6,LG Innotek
+34E894,TP-Link Technologies
+34E911,vivo Mobile Communication
+34ED1B,Cisco Systems
+34EE16,Apple
+34F015,Beijing Xiaomi Mobile Software
+34F043,Samsung Electronics
+34F39A,Intel Corporate
+34F39B,WizLAN
+34F5D7,Huawei Device
+34F62D,Sharp
+34F64B,Intel Corporate
+34F68D,Apple
+34F6D2,Panasonic Taiwan
+34F716,TP-Link Technologies
+34F8E7,Cisco Systems
+34FA1C,Beijing Xiaomi Mobile Software
+34FCB9,Hewlett Packard Enterprise
+34FCEF,LG Electronics (Mobile Communications)
+34FD6A,Apple
+34FD70,Intel Corporate
+34FE77,Apple
+34FE9E,Fujitsu Limited
+34FEC5,Shenzhen Sunwoda intelligent hardware
+34FFF3,Huawei Technologies
+380025,Intel Corporate
+380195,Samsung Electronics
+3809FB,Apple
+380A94,Samsung Electronics
+380B3C,Texas Instruments
+380B40,Samsung Electronics
+380E4D,Cisco Systems
+380F4A,Apple
+380FAD,Huawei Technologies
+3810F0,Hewlett Packard Enterprise
+381428,Dell
+38165A,zte
+3816D1,Samsung Electronics
+3817B1,Sagemcom Broadband SAS
+3817C3,Hewlett Packard Enterprise
+38182B,Espressif
+38184C,Sony Home Entertainment&Sound Products
+381868,Intel Corporate
+38192F,Nokia
+381A52,Seiko Epson
+381B9E,Qingdao Intelligent&Precise Electronics
+381C1A,Cisco Systems
+381F8D,Tuya Smart
+382028,Huawei Technologies
+382056,Cisco Systems
+3821C7,Hewlett Packard Enterprise
+3822F4,Huawei Device
+38256B,Microsoft Mobile Oy
+382656,TCL King Electrical Appliances(Huizhou)Co.
+382835,zte
+38295A,Guangdong Oppo Mobile Telecommunications
+382A19,Technica Engineering GmbH
+382C4A,ASUSTek Computer
+382CE5,Tuya Smart
+382DD1,Samsung Electronics
+382DE8,Samsung Electronics
+3830F9,LG Electronics (Mobile Communications)
+3833C5,Microsoft
+3835FB,Sagemcom Broadband SAS
+38378B,Huawei Technologies
+38384B,vivo Mobile Communication
+38396C,Huawei Device
+3839CD,vivo Mobile Communication
+383FE8,Huawei Technologies
+38420B,Sonos
+38437D,Compal Broadband Networks
+3844BE,Espressif
+384608,zte
+3847BC,Huawei Technologies
+38484C,Apple
+384A80,Samsung Electronics
+384C4F,Huawei Technologies
+384DD2,Huawei Device
+384F49,Juniper Networks
+384FF0,AzureWave Technology
+38521A,Nokia
+385247,Huawei Device
+38539C,Apple
+38549B,zte
+38563D,Microsoft
+3859F9,Hon Hai Precision Ind.
+385F66,Cisco Spvtg
+386077,Pegatron
+386233,Apple
+3863BB,Hewlett Packard
+386407,Qingdao Intelligent&Precise Electronics
+386504,Honor Device
+3865B2,Apple
+3866F0,Apple
+386893,Intel Corporate
+3868A4,Samsung Electronics
+386A77,Samsung Electronics
+386E88,zte
+386EA2,vivo Mobile Communication
+386EB2,Huawei Technologies
+386F6B,Guangdong Oppo Mobile Telecommunications
+3870F2,Huawei Technologies
+3871DE,Apple
+3876CA,Shenzhen Smart Intelligent TechnologyLtd
+387862,Sony
+387A0E,Intel Corporate
+387B01,Shenzhen MiaoMing Intelligent Technology
+387F8B,Apple
+3880DF,"Motorola Mobility, a Lenovo Company"
+3881D7,Texas Instruments
+388345,TP-Link Technologies
+388479,Cisco Meraki
+3886F7,Google
+3887D5,Intel Corporate
+38881E,Huawei Technologies
+3888A4,Apple
+38892C,Apple
+388A06,Samsung Electronics
+388ABE,Guangdong Oppo Mobile Telecommunications
+388B59,Google
+388C50,LG Electronics
+388CEF,Samsung Electronics
+388F30,Samsung Electronics
+389052,Huawei Technologies
+3890A5,Cisco Systems
+3890AF,zte
+389148,zte
+3891B7,Cisco Systems
+3891FB,Xenox Holding BV
+389496,Samsung Electronics
+3894ED,Netgear
+3898E9,Huawei Device
+389AF6,Samsung Electronics
+389CB2,Apple
+389D92,Seiko Epson
+389E4C,Hewlett Packard Enterprise
+389E80,zte
+38A067,Nokia Solutions and Networks GmbH & KG
+38A44B,Huawei Device
+38A4ED,Xiaomi Communications
+38A5C9,Tuya Smart
+38A659,Sagemcom Broadband SAS
+38A746,Compal Information (Kunshan)
+38AA09,Cisco Systems
+38AA20,zte
+38AA3C,Samsung Electro Mechanics
+38AB41,Texas Instruments
+38AFD7,Fujitsu Limited
+38B1DB,Hon Hai Precision Ind.
+38B3F7,Huawei Device
+38B54D,Apple
+38B725,Wistron Infocomm (Zhongshan)
+38B9AF,NXP Semiconductors Taiwan
+38BAB0,Broadcom
+38BAF8,Intel Corporate
+38BC01,Huawei Technologies
+38BD7A,Hewlett Packard Enterprise
+38C0EA,Fortinet
+38C43A,Apple
+38C6BD,Xiaomi Communications
+38C6CE,Nintendo
+38C85C,Cisco Spvtg
+38C986,Apple
+38CA73,Shenzhen MiaoMing  Intelligent Technology
+38CADA,Apple
+38D09C,Huawei Technologies
+38D269,Texas Instruments
+38D40B,Samsung Electronics
+38D547,ASUSTek Computer
+38D82F,zte
+38DEAD,Intel Corporate
+38E13D,Apple
+38E1AA,zte
+38E1F4,Sagemcom Broadband SAS
+38E2C4,Texas Instruments
+38E2DD,zte
+38E39F,"Motorola Mobility, a Lenovo Company"
+38E563,Guangdong Oppo Mobile Telecommunications
+38E60A,Xiaomi Communications
+38E7D8,HTC
+38EAA7,Hewlett Packard
+38EB47,Huawei Technologies
+38EC07,"Motorola Mobility, a Lenovo Company"
+38EC0D,Apple
+38ECE4,Samsung Electronics
+38ED18,Cisco Systems
+38F0C8,Logitech
+38F18F,Technicolor (China) Technology
+38F195,Huawei Technologies
+38F20D,Juniper Networks
+38F23E,Microsoft Mobile Oy
+38F554,Hisense Electric
+38F6CF,zte
+38F73D,Amazon Technologies
+38F7F1,Huawei Device
+38F85E,Humax
+38F889,Huawei Technologies
+38F9D3,Apple
+38FB14,Huawei Technologies
+38FC34,Huawei Device
+38FC98,Intel Corporate
+38FDF8,Cisco Systems
+3C01EF,Sony
+3C0518,Samsung Electronics
+3C058E,Huawei Technologies
+3C0630,Apple
+3C06A7,TP-Link Technologies
+3C0754,Apple
+3C0771,Sony
+3C07D7,Apple
+3C08CD,Juniper Networks
+3C08F6,Cisco Systems
+3C0A7A,Samsung Electronics
+3C0B59,Tuya Smart
+3C0E23,Cisco Systems
+3C0F02,Espressif
+3C135A,Xiaomi Communications
+3C13BB,Huawei Technologies
+3C13CC,Cisco Systems
+3C15C2,Apple
+3C15FB,Huawei Technologies
+3C1710,Sagemcom Broadband SAS
+3C189F,Nokia
+3C195E,Samsung Electronics
+3C1A65,Nokia
+3C1E04,D-Link International
+3C1EB5,Apple
+3C20F6,Samsung Electronics
+3C219C,Intel Corporate
+3C22FB,Apple
+3C240A,Huawei Device
+3C25D7,Nokia
+3C25F8,Dell
+3C26E4,Cisco Systems
+3C2763,SLE quality engineering GmbH & KG
+3C286D,Google
+3C2AF4,Brother Industries
+3C2C30,Dell
+3C2CA6,Beijing Xiaomi Electronics
+3C2DB7,Texas Instruments
+3C2EF9,Apple
+3C2EFF,Apple
+3C306F,Huawei Technologies
+3C3174,Google
+3C318A,Samsung Electronics
+3C32B9,Guangdong Oppo Mobile Telecommunications
+3C3332,D-Link
+3C3464,Apple
+3C363D,Nokia
+3C366A,Huawei Technologies
+3C3786,Netgear
+3C3824,Xiaomi Communications
+3C38F4,Sony
+3C39C8,Apple
+3C3B77,Apple
+3C410E,Cisco Systems
+3C46D8,TP-Link Technologies
+3C4711,Huawei Technologies
+3C4A92,Hewlett Packard
+3C4AC9,Huawei Device
+3C4DBE,Apple
+3C5002,Apple
+3C510E,Cisco Systems
+3C5282,Hewlett Packard
+3C52A1,TP-Link Systems
+3C5447,Huawei Technologies
+3C5731,Cisco Systems
+3C576C,Samsung Electronics
+3C5836,Sagemcom Broadband SAS
+3C585D,Sagemcom Broadband SAS
+3C58C2,Intel Corporate
+3C591E,TCL King Electrical Appliances (Huizhou)
+3C59C0,Huawei Technologies
+3C5A37,Samsung Electronics
+3C5AB4,Google
+3C5CC4,Amazon Technologies
+3C5CF1,eero
+3C5EC3,Cisco Systems
+3C6104,Juniper Networks
+3C6105,Espressif
+3C6200,Samsung Electronics
+3C64CF,TP-Link Systems
+3C65D1,Huawei Technologies
+3C678C,Huawei Technologies
+3C6A48,TP-Link Technologies
+3C6AA7,Intel Corporate
+3C6AD2,TP-Link Systems
+3C6D66,Nvidia
+3C6D89,Apple
+3C6F9B,zte
+3C6FEA,Panasonic India Pvt.
+3C71BF,Espressif
+3C7625,zte
+3C7787,Huawei Device
+3C77E6,Hon Hai Precision Ind.
+3C7843,Huawei Technologies
+3C7895,TP-Link Systems
+3C7C3F,ASUSTek Computer
+3C7D0A,Apple
+3C7DB1,Texas Instruments
+3C81D8,Sagemcom Broadband SAS
+3C8375,Microsoft
+3C8427,Espressif
+3C846A,TP-Link Technologies
+3C869A,Huawei Technologies
+3C86D1,vivo Mobile Communication
+3C8A1F,Espressif
+3C8AB0,Juniper Networks
+3C8B7F,Cisco Systems
+3C8BFE,Samsung Electronics
+3C8C93,Juniper Networks
+3C8D20,Google
+3C90E0,Huawei Technologies
+3C9180,Liteon Technology
+3C93F4,Huawei Technologies
+3C94D5,Juniper Networks
+3C9509,Liteon Technology
+3C970E,Wistron InfoComm(Kunshan)Co.
+3C9BC6,Huawei Device
+3C9BD6,Vizio
+3C9C0F,Intel Corporate
+3C9D56,Huawei Technologies
+3CA067,Liteon Technology
+3CA070,Blink by Amazon
+3CA10D,Samsung Electronics
+3CA161,Huawei Technologies
+3CA2C3,vivo Mobile Communication
+3CA308,Texas Instruments
+3CA348,vivo Mobile Communication
+3CA37E,Huawei Technologies
+3CA581,vivo Mobile Communication
+3CA616,vivo Mobile Communication
+3CA6F6,Apple
+3CA7AE,zte
+3CA80A,vivo Mobile Communication
+3CA82A,Hewlett Packard
+3CA916,Huawei Device
+3CA9AB,Nintendo
+3CA9F4,Intel Corporate
+3CAB8E,Apple
+3CAFB7,Xiaomi Communications
+3CB07E,Arounds Intelligent Equipment
+3CB233,Huawei Device
+3CB6B7,vivo Mobile Communication
+3CBBFD,Samsung Electronics
+3CBCD0,zte
+3CBD3E,Beijing Xiaomi Electronics
+3CBD69,Nokia Shanghai Bell
+3CBDD8,LG Electronics
+3CBF60,Apple
+3CBFD7,Apple
+3CC03E,Huawei Technologies
+3CC079,Shenzhen One-Nine Intelligent Electronic Science and Technology
+3CC243,Nokia
+3CC2E1,Xinhua Control Engineering
+3CC5C7,Huawei Technologies
+3CCD36,Apple
+3CCD40,Apple
+3CCD57,Beijing Xiaomi Mobile Software
+3CCD5D,Huawei Technologies
+3CCD93,LG Electronics
+3CCE73,Cisco Systems
+3CD0F8,Apple
+3CD92B,Hewlett Packard
+3CDA2A,zte
+3CDC75,Espressif
+3CDCBC,Samsung Electronics
+3CDD57,Apple
+3CDF1E,Cisco Systems
+3CDFBD,Huawei Technologies
+3CE002,Texas Instruments
+3CE064,Texas Instruments
+3CE072,Apple
+3CE441,Amazon Technologies
+3CE4B0,Texas Instruments
+3CE624,LG Display
+3CE824,Huawei Technologies
+3CE86E,Hewlett Packard Enterprise
+3CE90E,Espressif
+3CE9F7,Intel Corporate
+3CF011,Intel Corporate
+3CF591,Guangdong Oppo Mobile Telecommunications
+3CF652,zte
+3CF692,Huawei Device
+3CF72A,Nokia
+3CF75D,Zyxel Communications
+3CF7A4,Samsung Electronics
+3CF808,Huawei Technologies
+3CF862,Intel Corporate
+3CF9F0,zte
+3CFA06,Microsoft
+3CFA30,Palo Alto Networks
+3CFA43,Huawei Technologies
+3CFA80,Huawei Technologies
+3CFB02,Apple
+3CFDFE,Intel Corporate
+3CFEAC,Cisco Systems
+3CFFD8,Huawei Technologies
+40017A,Cisco Systems
+400326,NXP Semiconductor (Tianjin)
+400634,Huawei Device
+4006A0,Texas Instruments
+4006D5,Cisco Systems
+400877,Xiaomi Communications
+400E85,Samsung Electro-mechanics(Thailand)
+400EF3,zte
+4011C3,Samsung Electronics
+401482,Cisco Systems
+4014AD,Huawei Device
+40163B,Samsung Electronics
+40167E,ASUSTek Computer
+40169F,TP-Link Technologies
+4016FA,EKM Metering
+401C83,Intel Corporate
+401CD4,Huawei Device
+4022D8,Espressif
+4024D2,Huawei Device
+4025C2,Intel Corporate
+402619,Apple
+402641,Huawei Technologies
+4027A8,Cisco Meraki
+402814,RFI Engineering
+402BA1,Sony
+402E71,Texas Instruments
+402F86,LG Innotek
+403004,Apple
+40313C,"Xiaomi Electronics,CO."
+40331A,Apple
+4035E6,Samsung Electronics
+4036B7,Juniper Networks
+403B7B,Huawei Device
+403CFC,Apple
+403DEC,Humax
+403F8C,TP-Link Technologies
+4040A7,Sony
+40410D,Huawei Technologies
+404244,Cisco Systems
+4044CE,Huawei Technologies
+4044F7,Nintendo
+4044FD,Realme Chongqing Mobile Telecommunications
+4045A0,vivo Mobile Communication
+4045C4,Huawei Technologies
+40475E,eero
+40486E,Nokia Solutions and Networks GmbH & KG
+40490F,Hon Hai Precision Ind.
+40497C,eero
+404A03,Zyxel Communications
+404CCA,Espressif
+404D7F,Apple
+404D8E,Huawei Technologies
+404E36,HTC
+404F42,Huawei Technologies
+405493,zte
+405539,Cisco Systems
+405582,Nokia
+405846,vivo Mobile Communication
+405899,Logitech Far East
+405B7F,Broadcom Limited
+405CFD,Dell
+405D82,Netgear
+405EE1,Shenzhen H&T Intelligent Control
+405EF6,Samsung Electronics
+405FC2,Texas Instruments
+4062EE,Chicony Electronics
+4065A3,Sagemcom Broadband SAS
+406C8F,Apple
+406F27,Huawei Technologies
+4070F5,Apple
+407183,Juniper Networks
+4074E0,Intel Corporate
