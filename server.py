@@ -45,6 +45,10 @@ def create_app(shutdown_event: threading.Event | None = None) -> Flask:
     def assets(filename: str) -> Response:
         return send_from_directory(str(assets_dir), filename)
 
+    @app.get("/favicon.ico")
+    def favicon() -> Response:
+        return send_from_directory(str(assets_dir), "icon.ico")
+
     @app.get("/api/health")
     def health() -> Response:
         info = detect_network()
